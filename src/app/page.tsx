@@ -1,4 +1,5 @@
 import Link from "next/link";
+import MobileNav from "@/components/MobileNav";
 import {
   profile,
   skills,
@@ -30,6 +31,7 @@ export default function Home() {
           <Link href="/" className="text-2xl font-extrabold tracking-tight text-white">
             MO<span className="text-cyan-400">.</span>
           </Link>
+          <MobileNav />
 
           <div className="hidden items-center gap-8 md:flex">
             {sections.map((item) => (

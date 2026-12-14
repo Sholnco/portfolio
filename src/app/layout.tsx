@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
 import Footer from "@/components/Footer";
@@ -11,10 +11,16 @@ export const metadata: Metadata = {
     "Biomedical scientist and engineer working at the intersection of wet-lab research, AI/ML, bioinformatics, and software engineering.",
 };
 
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  maximumScale: 5,
+};
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className="scroll-smooth">
-      <body className={`${inter.className} bg-slate-950 text-slate-200 antialiased`}>
+      <body className={`${inter.className} overflow-x-hidden bg-[#080d18] text-slate-200 antialiased`}>
         {children}
         <Footer />
       </body>
