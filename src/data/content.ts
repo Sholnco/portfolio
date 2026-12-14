@@ -109,7 +109,19 @@ export const projects = [
 ];
 
 export const experience = [
+  
   {
+    role: "IT Systems Manager",
+    org: "Ayotayo Schools, Lagos",
+    period: "Jan 2026 - Present",
+    bullets: [
+      "Spearheaded the deployment and administration of the Computer-Based Testing (CBT) platform, ensuring 99.9% uptime during high-stakes examinations.",
+      "Oversaw backend database operations, managing user profiles, exam records, and data security protocols.",
+      "Directed hardware provisioning and network infrastructure, configuring examination laptops over a secure LAN.",
+      "Supervised technical readiness and live exam support, troubleshooting system bottlenecks in real time.",
+    ],
+  },
+{
     role: "Research Intern - Pharmaceutical Microbiology & Biotechnology",
     org: "University of Lagos College of Medicine",
     period: "Oct 2026 - Present",
@@ -171,6 +183,8 @@ export const education = [
 export const publication = {
   citation: "Ekpunobi, F. N., Okoye, S. C., Oghonyon, E. I., Chukwunwejim, C. R., Ochieng, M. A., Idowu, O. T., Usen-Obong, S., Olushola, M. O., & Agu, K. C. (2025). Computational evaluation of indole alkaloids from Rauwolfia vomitoria as potential anticancer agents: Molecular docking and ADME profiling. Journal of Advances in Medical and Pharmaceutical Sciences, 27(10), 62-81.",
   doi: "https://doi.org/10.9734/jamps/2025/v27i10823",
+
+  contribution: "Co-authored (8th of 9 authors): performed molecular docking preparation, ligand curation, and ADME profiling analysis of indole alkaloids from Rauwolfia vomitoria.",
 };
 
 export const researchInterests = [
