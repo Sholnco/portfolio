@@ -162,7 +162,7 @@ export default function Home() {
       <section className="border-b border-white/10 bg-white/[0.02]">
         <div className="mx-auto grid max-w-7xl grid-cols-2 gap-8 px-6 py-12 md:grid-cols-4">
           {[
-            [String(42), "Featured Projects"],
+            ["42+", "GitHub Repositories"],
             ["01", "Research Publication"],
             [String(certifications.length).padStart(2, "0"), "Certifications"],
             [String(education.length).padStart(2, "0"), "Academic Qualifications"],
