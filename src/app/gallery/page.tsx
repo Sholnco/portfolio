@@ -1,8 +1,10 @@
 import Link from "next/link";
-import Image from "next/image";
 
 export default function GalleryPage() {
   const images = [
+    { src: "/images/biosafety-cabinet-work.jpg", alt: "Biosafety Cabinet Work", caption: "Aseptic microbiological work inside a biosafety cabinet" },
+    { src: "/images/lab-ppe-portrait.jpg", alt: "Laboratory PPE", caption: "Full biosafety PPE: respirator, goggles, gown, and gloves" },
+    { src: "/images/tb-diagnostics-lab.jpg", alt: "TB Diagnostics Lab", caption: "Tuberculosis and AFB smear diagnostics station" },
     { src: "/images/BCCAS_porject.jpg", alt: "BCCAS Interface", caption: "BCCAS Colony Analysis System" },
     { src: "/images/incubator.jpg", alt: "Incubator Prototype", caption: "Low-cost biomedical incubator prototype" },
     { src: "/images/medlocator.png", alt: "MedLocateNG", caption: "Healthcare Discovery Platform" },
@@ -17,15 +19,13 @@ export default function GalleryPage() {
         
         <h1 className="text-4xl font-extrabold text-white mb-4">Gallery</h1>
         <p className="text-slate-400 mb-12 max-w-2xl">
-          A visual look at my laboratory research, software projects, and engineering prototypes.
+          A visual look at my laboratory research, biosafety practices, software projects, and engineering prototypes.
         </p>
 
-        {/* Changed to 4 columns on large screens and a 4:3 aspect ratio */}
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
           {images.map((img, i) => (
             <div key={i} className="group relative flex flex-col rounded-xl overflow-hidden border border-white/10 bg-[#0f172a] hover:border-cyan-500/50 transition-all duration-300">
               <div className="aspect-[4/3] relative overflow-hidden bg-slate-800 flex items-center justify-center">
-                {/* Using a standard img tag here to avoid Next.js Image domain issues */}
                 <img 
                   src={img.src} 
                   alt={img.alt} 
