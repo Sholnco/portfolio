@@ -240,13 +240,19 @@ export const equipment = [
     skills: "Cold-chain sample preservation, daily temperature logging and quality control, biohazard containment, and safe handling of infectious/pathological materials.",
   },
   {
+    name: "Specimen Cold Storage & Organization (Biohazard Fridge Interior)",
+    image: "/images/equipment/biohazard-refrigerator-interior.jpg",
+    function: "Organized cold storage of clinical specimen tubes, diagnostic reagents, and culture media under controlled temperature to preserve sample integrity.",
+    skills: "Specimen racking and labeling, biosafety segregation of clinical samples, inventory tracking, and cold-chain handling inside a biohazard-designated unit.",
+  },
+  {
     name: "Thermo Scientific Microfuge 16",
     image: "/images/equipment/thermo-microfuge-16.jpg",
     function: "Rapid benchtop micro-centrifugation of small-volume samples (1.5/2.0 mL tubes) for DNA/RNA extraction, cell pelleting, and phase separation.",
     skills: "Loading and balancing microcentrifuge rotors, programming RPM/RCF and pulse-spin cycles, safe lid-latching, and spin-column/supernatant separation.",
   },
   {
-    name: "BIOBASE CO₂ Incubator (Air Jacket)",
+    name: "BIOBASE CO2 Incubator (Air Jacket)",
     image: "/images/equipment/biobase-co2-incubator.jpg",
     function: "Maintains precise temperature, CO2 concentration (5.0%), and humidity for cell/tissue culture and CO2-dependent microbiological incubation.",
     skills: "CO2 and temperature parameter setting/monitoring, aseptic loading/unloading, contamination control under biohazard conditions, and environmental QC monitoring.",
@@ -304,6 +310,12 @@ export const equipment = [
     image: "/images/equipment/laboratory-microwave.jpg",
     function: "Rapid heating of microbiological media, buffers, or reagents in a designated laboratory-only microwave.",
     skills: "Safe microwave heating protocols, power/time selection, and cross-contamination prevention.",
+  },
+  {
+    name: "VWR Digital Water Bath",
+    image: "/images/equipment/vwr-water-bath.jpg",
+    function: "Temperature-controlled water bath with digital display and gabled cover for warming reagents, media, and biological samples uniformly.",
+    skills: "Digital temperature setting, water level maintenance, safe cover handling, and uniform sample warming.",
   },
   {
     name: "Automatic Voltage Regulator (Samsung AVR-2000VA)",
