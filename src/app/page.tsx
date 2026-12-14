@@ -405,10 +405,10 @@ export default function Home() {
               <p className="text-xs font-bold uppercase tracking-widest text-cyan-400">
                 Peer-Reviewed Publication / 2025
               </p>
-              <h3 className="mt-5 text-xl font-bold leading-8 text-white">
-                {publication.citation
-            {publication.contribution && <p className="mt-3 text-sm text-slate-400">{publication.contribution}</p>}}
-              </h3>
+              <h3 className="mt-5 text-xl font-bold leading-8 text-white">{publication.citation}</h3>
+              {publication.contribution && <p className="mt-4 text-sm leading-7 text-slate-400">{publication.contribution}</p>}
+
+
               <a
                 href={publication.doi}
                 target="_blank"
