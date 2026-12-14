@@ -209,25 +209,6 @@ My research interests span Biomedical AI, computational microbiology, and bioinf
 Ultimately, my goal in pursuing a Masters/PhD is to develop intelligent laboratory systems that not only automate workflows but also extract actionable insights from complex biological datasets, making diagnostics faster, cheaper, and more accessible.
 `;
 export const equipment = [
-  
-  {
-    name: "NewLife Laboratory Incubator",
-    image: "/images/equipment/newlife-incubator.jpg",
-    function: "Maintains a stable controlled temperature for culturing and incubating microbiological specimens such as Mycobacterium tuberculosis and bacterial isolates.",
-    skills: "Temperature monitoring and adjustment, daily QC temperature charting, aseptic plate/tube placement, and contamination-free incubation.",
-  },
-  {
-    name: "Specimen Cold Storage & Organization (Biohazard Fridge Interior)",
-    image: "/images/equipment/biohazard-refrigerator-interior.jpg",
-    function: "Organized cold storage of clinical specimen tubes, diagnostic reagents, and culture media under controlled temperature to preserve sample integrity.",
-    skills: "Specimen racking and labeling, biosafety segregation of clinical samples, inventory tracking, and cold-chain handling inside a biohazard-designated unit.",
-  },
-  {
-    name: "VWR Digital Water Bath",
-    image: "/images/equipment/vwr-water-bath.jpg",
-    function: "Temperature-controlled water bath with digital display and gabled cover for warming reagents, media, and biological samples uniformly.",
-    skills: "Digital temperature setting, water level maintenance, safe cover handling, and uniform sample warming.",
-  },
 {
     name: "GeneXpert Molecular Diagnostic System",
     image: "/images/equipment/genexpert-system.jpg",
@@ -329,5 +310,23 @@ export const equipment = [
     image: "/images/equipment/analytical-balance-fa2004a.jpg",
     function: "High-precision weighing (0.0001 g) of chemical reagents, media components, and biological samples using a glass draft shield.",
     skills: "Calibration, tare/zeroing, precise weighing, draft-shield operation, and contamination-free sample handling.",
+  },
+  {
+    name: "NewLife Laboratory Incubator",
+    image: "/images/equipment/newlife-incubator.jpg",
+    function: "Maintains a stable controlled temperature for culturing and incubating microbiological specimens such as Mycobacterium tuberculosis and bacterial isolates.",
+    skills: "Temperature monitoring and adjustment, daily QC temperature charting, aseptic plate/tube placement, and contamination-free incubation.",
+  },
+  {
+    name: "Specimen Cold Storage & Organization (Biohazard Fridge Interior)",
+    image: "/images/equipment/biohazard-refrigerator-interior.jpg",
+    function: "Organized cold storage of clinical specimen tubes, diagnostic reagents, and culture media under controlled temperature to preserve sample integrity.",
+    skills: "Specimen racking and labeling, biosafety segregation of clinical samples, inventory tracking, and cold-chain handling inside a biohazard-designated unit.",
+  },
+  {
+    name: "VWR Digital Water Bath",
+    image: "/images/equipment/vwr-water-bath.jpg",
+    function: "Temperature-controlled water bath with digital display and gabled cover for warming reagents, media, and biological samples uniformly.",
+    skills: "Digital temperature setting, water level maintenance, safe cover handling, and uniform sample warming.",
   },
 ];
