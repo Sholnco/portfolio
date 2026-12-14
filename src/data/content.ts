@@ -224,7 +224,7 @@ export const equipment = [
   {
     name: "NewLife Laboratory Incubator",
     image: "/images/equipment/newlife-incubator.jpg",
-    function: "Maintains a stable controlled temperature (e.g., 35.0°C) for culturing and incubating microbiological specimens such as Mycobacterium tuberculosis and bacterial isolates.",
+    function: "Maintains a stable controlled temperature for culturing and incubating microbiological specimens such as Mycobacterium tuberculosis and bacterial isolates.",
     skills: "Temperature monitoring and adjustment, daily QC temperature charting, aseptic plate/tube placement, and contamination-free incubation.",
   },
   {
@@ -240,12 +240,6 @@ export const equipment = [
     skills: "Cold-chain sample preservation, daily temperature logging and quality control, biohazard containment, and safe handling of infectious/pathological materials.",
   },
   {
-    name: "Specimen Cold Storage & Organization (Biohazard Fridge Interior)",
-    image: "/images/equipment/biohazard-refrigerator-interior.jpg",
-    function: "Organized cold storage of clinical specimen tubes, diagnostic reagents, and culture media under controlled temperature to preserve sample integrity.",
-    skills: "Specimen racking and labeling, biosafety segregation of clinical samples, inventory tracking, and cold-chain handling inside a biohazard-designated unit.",
-  },
-  {
     name: "Thermo Scientific Microfuge 16",
     image: "/images/equipment/thermo-microfuge-16.jpg",
     function: "Rapid benchtop micro-centrifugation of small-volume samples (1.5/2.0 mL tubes) for DNA/RNA extraction, cell pelleting, and phase separation.",
@@ -254,8 +248,8 @@ export const equipment = [
   {
     name: "BIOBASE CO₂ Incubator (Air Jacket)",
     image: "/images/equipment/biobase-co2-incubator.jpg",
-    function: "Maintains precise temperature (35.0°C), CO₂ concentration (5.0%), and humidity for cell/tissue culture and CO₂-dependent microbiological incubation.",
-    skills: "CO₂ and temperature parameter setting/monitoring, aseptic loading/unloading, contamination control under biohazard conditions, and environmental QC monitoring.",
+    function: "Maintains precise temperature, CO2 concentration (5.0%), and humidity for cell/tissue culture and CO2-dependent microbiological incubation.",
+    skills: "CO2 and temperature parameter setting/monitoring, aseptic loading/unloading, contamination control under biohazard conditions, and environmental QC monitoring.",
   },
   {
     name: "BD BACTEC FX40 & BD Phoenix M50 Systems",
@@ -278,7 +272,7 @@ export const equipment = [
   {
     name: "Eppendorf Centrifuge 5702 R (Open Rotor View)",
     image: "/images/equipment/eppendorf-centrifuge-5702r-open.jpg",
-    function: "Swing-bucket rotor centrifugation for larger-volume tubes, with clear view of sample loading and refrigerated parameters (15°C, 4.4 × 1000 rpm).",
+    function: "Swing-bucket rotor centrifugation for larger-volume tubes, with clear view of sample loading and refrigerated parameters.",
     skills: "Swing-bucket rotor loading and balancing, setting refrigerated temperature and speed/time, and inspecting tube integrity after centrifugation.",
   },
   {
@@ -290,7 +284,7 @@ export const equipment = [
   {
     name: "Boekel Scientific CCC 1.4d Complete Culture Control Incubator",
     image: "/images/equipment/boekel-ccc-1-4d-incubator.jpg",
-    function: "Controlled-temperature culture incubation (34.8°C display) with wire shelving for culture tubes and microbiological samples.",
+    function: "Controlled-temperature culture incubation with wire shelving for culture tubes and microbiological samples.",
     skills: "Incubator temperature setting and monitoring, organized tube placement, and culture growth maintenance.",
   },
   {
@@ -308,14 +302,8 @@ export const equipment = [
   {
     name: "Laboratory Microwave (Not for Food Items)",
     image: "/images/equipment/laboratory-microwave.jpg",
-    function: "Rapid heating of microbiological media, buffers, or reagents in a designated laboratory-only microwave (NOT FOR FOOD ITEMS).",
-    skills: "Safe microwave heating protocols, power/time selection, and cross-contamination prevention in laboratory-only equipment.",
-  },
-  {
-    name: "VWR Digital Water Bath",
-    image: "/images/equipment/vwr-water-bath.jpg",
-    function: "Temperature-controlled water bath with digital display and gabled cover for warming reagents, media, and biological samples uniformly.",
-    skills: "Digital temperature setting, water level maintenance, safe cover handling, and uniform sample warming.",
+    function: "Rapid heating of microbiological media, buffers, or reagents in a designated laboratory-only microwave.",
+    skills: "Safe microwave heating protocols, power/time selection, and cross-contamination prevention.",
   },
   {
     name: "Automatic Voltage Regulator (Samsung AVR-2000VA)",

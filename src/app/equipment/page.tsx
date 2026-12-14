@@ -27,8 +27,8 @@ export default function EquipmentPage() {
               <div className="p-6 border-t border-white/10 flex-grow">
                 <h2 className="text-lg font-bold text-white mb-4">{item.name}</h2>
                 <p className="text-xs font-bold uppercase tracking-widest text-cyan-400 mb-1">Function</p>
-                <p className="text-sm text-slate-300 mb-4 leading-relaxed">{item.function}</p>
-                <p className="text-xs font-bold uppercase tracking-widest text-cyan-400 mb-1">Skills Involved</p>
+                <p className="text-sm text-slate-300 mb-5 leading-relaxed">{item.function}</p>
+                <p className="text-xs font-bold uppercase tracking-widest text-cyan-400 mb-1">Skills Gained</p>
                 <p className="text-sm text-slate-400 leading-relaxed">{item.skills}</p>
               </div>
             </div>
