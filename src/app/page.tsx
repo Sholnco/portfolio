@@ -16,6 +16,7 @@ const sections = [
   { label: "Research", href: "#research" },
   { label: "Experience", href: "#experience" },
   { label: "Gallery", href: "/gallery" },
+  { label: "Equipment", href: "/equipment" },
   { label: "Contact", href: "#contact" },
 ];
 

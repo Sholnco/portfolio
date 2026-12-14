@@ -208,3 +208,41 @@ My research interests span Biomedical AI, computational microbiology, and bioinf
 
 Ultimately, my goal in pursuing a Masters/PhD is to develop intelligent laboratory systems that not only automate workflows but also extract actionable insights from complex biological datasets, making diagnostics faster, cheaper, and more accessible.
 `;
+export const equipment = [
+  {
+    name: "Compound Light Microscope",
+    image: "/images/equipment/microscope.jpg",
+    function: "Visual identification of bacteria, fungi, and parasites at high magnification.",
+    skills: "Slide preparation, Gram staining, oil-immersion focusing, morphological identification",
+  },
+  {
+    name: "Centrifuge",
+    image: "/images/equipment/centrifuge.jpg",
+    function: "Separates components of blood, urine, or culture samples by density.",
+    skills: "Sample balancing, RPM selection, tube handling, separation technique",
+  },
+  {
+    name: "Autoclave",
+    image: "/images/equipment/autoclave.jpg",
+    function: "Sterilizes laboratory equipment and media using high-pressure steam.",
+    skills: "Sterilization protocol, pressure monitoring, safety handling",
+  },
+  {
+    name: "Incubator",
+    image: "/images/equipment/incubator.jpg",
+    function: "Maintains controlled temperature for bacterial and cell culture growth.",
+    skills: "Temperature control, sterile handling, culture monitoring",
+  },
+  {
+    name: "Biosafety Cabinet",
+    image: "/images/equipment/biosafety-cabinet.jpg",
+    function: "Provides a sterile workspace for handling infectious or sensitive samples.",
+    skills: "Aseptic technique, airflow awareness, contamination control",
+  },
+  {
+    name: "Spectrophotometer",
+    image: "/images/equipment/spectrophotometer.jpg",
+    function: "Measures absorbance and concentration of biological samples.",
+    skills: "Wavelength selection, calibration, concentration analysis",
+  },
+];
