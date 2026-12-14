@@ -14,22 +14,14 @@ export default function GalleryPage() {
         <Link href="/" className="text-sm font-medium text-cyan-400 hover:text-cyan-300 mb-8 inline-block">
           &larr; Back to Home
         </Link>
-        
         <h1 className="text-4xl font-extrabold text-white mb-4">Gallery</h1>
-        <p className="text-slate-400 mb-12 max-w-2xl">
-          A visual look at my laboratory research, software projects, and engineering prototypes.
-        </p>
+        <p className="text-slate-400 mb-12 max-w-2xl">A visual look at my laboratory research, software projects, and engineering prototypes.</p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {images.map((img, i) => (
             <div key={i} className="group relative flex flex-col rounded-2xl overflow-hidden border border-white/10 bg-[#0f172a] hover:border-cyan-500/50 transition-all duration-300">
               <div className="aspect-[4/3] relative overflow-hidden bg-slate-800">
-                <Image 
-                  src={img.src} 
-                  alt={img.alt} 
-                  fill 
-                  className="object-cover group-hover:scale-105 transition-transform duration-500"
-                />
+                <Image src={img.src} alt={img.alt} fill className="object-cover group-hover:scale-105 transition-transform duration-500" />
               </div>
               <div className="p-5 border-t border-white/10">
                 <h3 className="font-bold text-white mb-1">{img.alt}</h3>
