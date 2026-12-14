@@ -41,7 +41,28 @@ export const skills = [
 ];
 
 export const projects = [
+  
   {
+    slug: "ayotayo-cbt-platform",
+    image: "/images/ayotayo-cbt-platform.jpg",
+    title: "Ayotayo Schools CBT & School Management Platform",
+    shortDescription:
+      "Live full-stack school portal for computer-based testing, automated WAEC/JAMB-aligned report cards, student promotion, and class management (1000+ active users).",
+    tags: ["Web App", "Full-Stack", "EdTech", "CBT", "Vercel"],
+    problem:
+      "Ayotayo Schools needed a secure, reliable digital platform to run computer-based examinations for 1000+ students, automate report card generation, and manage classes, teachers, and academic terms without manual grading bottlenecks.",
+    approach:
+      "Designed and built a complete web platform with secure CBT exam delivery, real-time monitoring, auto-grading and instant results, automated report cards with grades/comments/stamps, student/teacher/class management, bulk promotion, and performance tracking aligned with WAEC and JAMB standards.",
+    result:
+      "A live production platform serving 1000+ active users with 99.9% exam uptime, replacing manual grading and report card processes with automated, reliable workflows.",
+    contribution:
+      "I architected, built, and deployed the platform end-to-end — from UI/UX and frontend to backend database operations, exam security, auto-grading logic, report card generation, and production deployment on Vercel.",
+    improvement:
+      "Next iterations would add offline exam mode for unstable networks, role-based audit logs, SMS/email result notifications to parents, and AI-assisted question bank analytics.",
+    github: "https://github.com/Sholnco",
+    link: "https://ayotayoschoolscbt.vercel.app/",
+  },
+{
     slug: "bccas",
     title: "Biological Colony Chamber Analysis System (BCCAS)",
     shortDescription: "Computer-vision system that automatically detects, counts, and analyses microbial colonies from laboratory plate images.",
@@ -115,6 +136,7 @@ export const experience = [
     org: "Ayotayo Schools, Lagos",
     period: "Jan 2026 - Present",
     bullets: [
+      "Designed and deployed the school's Computer-Based Testing (CBT) and school management web platform (1000+ active users, WAEC/JAMB-aligned grading, auto-grading exams, report cards, and class promotion).",
       "Spearheaded the deployment and administration of the Computer-Based Testing (CBT) platform, ensuring 99.9% uptime during high-stakes examinations.",
       "Oversaw backend database operations, managing user profiles, exam records, and data security protocols.",
       "Directed hardware provisioning and network infrastructure, configuring examination laptops over a secure LAN.",

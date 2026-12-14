@@ -1,4 +1,4 @@
-﻿import { projects } from "@/data/content";
+import { projects } from "@/data/content";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 
@@ -68,7 +68,14 @@ export default async function ProjectPage(props: {
             </div>
 
             <div className="mt-10 flex flex-wrap gap-3">
-              {project.github && (
+                      {project.link && (
+          <div className="mt-10">
+            <a href={project.link} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 bg-cyan-400 hover:bg-cyan-300 text-slate-950 px-6 py-3 rounded-lg font-bold transition-colors">
+              Visit Live Platform &rarr;
+            </a>
+          </div>
+        )}
+
                 <a
                   href={project.github}
                   target="_blank"

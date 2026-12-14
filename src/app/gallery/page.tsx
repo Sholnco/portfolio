@@ -8,6 +8,7 @@ export default function GalleryPage() {
     { src: "/images/BCCAS_porject.jpg", alt: "BCCAS Interface", caption: "BCCAS Colony Analysis System" },
     { src: "/images/incubator.jpg", alt: "Incubator Prototype", caption: "Low-cost biomedical incubator prototype" },
     { src: "/images/medlocator.png", alt: "MedLocateNG", caption: "Healthcare Discovery Platform" },
+    { src: "/images/ayotayo-cbt-platform.jpg", alt: "Ayotayo CBT Platform", caption: "Live CBT & school management platform (1000+ active users)" },
   ];
 
   return (
