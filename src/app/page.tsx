@@ -14,7 +14,8 @@ const sections = [
   { label: "About", href: "#about" },
   { label: "Projects", href: "#projects" },
   { label: "Research", href: "#research" },
-  { label: "Experience", href: "#experience" },`n  { label: "Gallery", href: "/gallery" },
+  { label: "Experience", href: "#experience" },
+  { label: "Gallery", href: "/gallery" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -42,7 +43,7 @@ export default function Home() {
           </div>
 
           <a
-            href={`mailto:${profile.email}`}
+            href={"mailto:" + profile.email}
             className="rounded-full border border-cyan-400/40 px-5 py-2.5 text-sm font-semibold text-cyan-300 transition hover:bg-cyan-400 hover:text-slate-950"
           >
             Let's Connect
@@ -238,7 +239,7 @@ export default function Home() {
             {projects.map((project, index) => (
               <Link
                 key={project.slug}
-                href={`/projects/${project.slug}`}
+                href={"/projects/" + project.slug}
                 className="group rounded-2xl border border-white/10 bg-[#0d1422] p-7 transition duration-300 hover:-translate-y-1 hover:border-cyan-400/50 hover:bg-[#111d30]"
               >
                 <div className="mb-8 flex items-center justify-between">
@@ -294,7 +295,7 @@ export default function Home() {
 
         <div className="max-w-4xl space-y-10 border-l border-white/10 pl-7 md:pl-10">
           {experience.map((item, index) => (
-            <article key={`${item.role}-${index}`} className="relative">
+            <article key={item.role + "-" + index} className="relative">
               <span className="absolute -left-[33px] top-2 h-3 w-3 rounded-full border-2 border-cyan-400 bg-[#080d18] md:-left-[45px]" />
 
               <p className="text-xs font-bold uppercase tracking-widest text-cyan-400">
@@ -467,7 +468,7 @@ export default function Home() {
           </p>
 
           <a
-            href={`mailto:${profile.email}`}
+            href={"mailto:" + profile.email}
             className="mt-9 inline-block rounded-lg bg-cyan-400 px-8 py-4 font-bold text-slate-950 transition hover:bg-cyan-300"
           >
             Contact Me
