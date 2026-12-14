@@ -1,5 +1,4 @@
 import Link from "next/link";
-import Image from "next/image";
 import { equipment } from "@/data/content";
 
 export default function EquipmentPage() {
@@ -18,11 +17,11 @@ export default function EquipmentPage() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {equipment.map((item, i) => (
             <div key={i} className="group flex flex-col rounded-2xl overflow-hidden border border-white/10 bg-[#0f172a] hover:border-cyan-500/50 transition-all duration-300">
-              <div className="aspect-[4/3] relative overflow-hidden bg-slate-800 flex items-center justify-center">
+              <div className="aspect-[4/3] relative overflow-hidden bg-black flex items-center justify-center">
                 <img
                   src={item.image}
                   alt={item.name}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
                 />
               </div>
               <div className="p-6 border-t border-white/10 flex-grow">
