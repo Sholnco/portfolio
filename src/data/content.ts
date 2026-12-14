@@ -222,12 +222,6 @@ export const equipment = [
     skills: "Operating pressurized steam cycles, monitoring temperature/pressure gauges, loading and unloading sterile materials, and adhering to biosafety sterilization protocols.",
   },
   {
-    name: "NewLife Laboratory Incubator",
-    image: "/images/equipment/newlife-incubator.jpg",
-    function: "Maintains a stable controlled temperature for culturing and incubating microbiological specimens such as Mycobacterium tuberculosis and bacterial isolates.",
-    skills: "Temperature monitoring and adjustment, daily QC temperature charting, aseptic plate/tube placement, and contamination-free incubation.",
-  },
-  {
     name: "Eppendorf Centrifuge 5702 R",
     image: "/images/equipment/eppendorf-centrifuge-5702r.jpg",
     function: "Refrigerated benchtop centrifugation used to separate blood, serum, plasma, urine, and microbiological suspensions by density at controlled temperatures.",
@@ -238,12 +232,6 @@ export const equipment = [
     image: "/images/equipment/biohazard-refrigerator.jpg",
     function: "Cold storage of clinical specimens, diagnostic reagents, culture media, and biohazardous laboratory samples at controlled temperatures.",
     skills: "Cold-chain sample preservation, daily temperature logging and quality control, biohazard containment, and safe handling of infectious/pathological materials.",
-  },
-  {
-    name: "Specimen Cold Storage & Organization (Biohazard Fridge Interior)",
-    image: "/images/equipment/biohazard-refrigerator-interior.jpg",
-    function: "Organized cold storage of clinical specimen tubes, diagnostic reagents, and culture media under controlled temperature to preserve sample integrity.",
-    skills: "Specimen racking and labeling, biosafety segregation of clinical samples, inventory tracking, and cold-chain handling inside a biohazard-designated unit.",
   },
   {
     name: "Thermo Scientific Microfuge 16",
@@ -310,12 +298,6 @@ export const equipment = [
     image: "/images/equipment/laboratory-microwave.jpg",
     function: "Rapid heating of microbiological media, buffers, or reagents in a designated laboratory-only microwave.",
     skills: "Safe microwave heating protocols, power/time selection, and cross-contamination prevention.",
-  },
-  {
-    name: "VWR Digital Water Bath",
-    image: "/images/equipment/vwr-water-bath.jpg",
-    function: "Temperature-controlled water bath with digital display and gabled cover for warming reagents, media, and biological samples uniformly.",
-    skills: "Digital temperature setting, water level maintenance, safe cover handling, and uniform sample warming.",
   },
   {
     name: "Automatic Voltage Regulator (Samsung AVR-2000VA)",
