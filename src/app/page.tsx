@@ -1,231 +1,484 @@
-import Link from "next/link";
-import { profile, skills, projects, experience, education, publication, researchInterests, certifications } from "@/data/content";
+﻿import Link from "next/link";
+import {
+  profile,
+  skills,
+  projects,
+  experience,
+  education,
+  publication,
+  researchInterests,
+  certifications,
+} from "@/data/content";
+
+const sections = [
+  { label: "About", href: "#about" },
+  { label: "Projects", href: "#projects" },
+  { label: "Research", href: "#research" },
+  { label: "Experience", href: "#experience" },
+  { label: "Contact", href: "#contact" },
+];
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-slate-950 text-slate-200 font-sans selection:bg-sky-500/30 overflow-hidden">
-      
-      {/* HERO SECTION */}
-      <section className="relative border-b border-slate-800/50">
-        <div className="absolute inset-0 bg-[linear-gradient(to_right,#1e293b_1px,transparent_1px),linear-gradient(to_bottom,#1e293b_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)] opacity-30"></div>
-        
-        <div className="relative max-w-5xl mx-auto px-6 pt-32 pb-24 text-center z-10">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-500/10 border border-sky-500/20 text-sky-400 text-sm font-medium mb-8">
-            <span className="relative flex h-2 w-2">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-sky-400 opacity-75"></span>
-              <span className="relative inline-flex rounded-full h-2 w-2 bg-sky-500"></span>
-            </span>
-            Available for research, engineering & consulting roles
+    <main className="min-h-screen overflow-hidden bg-[#080d18] text-slate-200">
+
+      {/* NAVIGATION */}
+      <header className="sticky top-0 z-50 border-b border-white/10 bg-[#080d18]/90 backdrop-blur-xl">
+        <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
+          <Link href="/" className="text-2xl font-extrabold tracking-tight text-white">
+            MO<span className="text-cyan-400">.</span>
+          </Link>
+
+          <div className="hidden items-center gap-8 md:flex">
+            {sections.map((item) => (
+              <a
+                key={item.label}
+                href={item.href}
+                className="text-sm font-medium text-slate-400 transition hover:text-cyan-400"
+              >
+                {item.label}
+              </a>
+            ))}
           </div>
-          
-          <h1 className="text-5xl md:text-7xl font-extrabold text-white tracking-tight mb-6">
-            {profile.name}
-          </h1>
-          <h2 className="text-2xl md:text-3xl text-sky-400 font-semibold mb-6">
-            {profile.title}
-          </h2>
-          <p className="text-lg text-slate-400 max-w-3xl mx-auto leading-relaxed mb-10">
-            {profile.summary}
-          </p>
-          
-          <div className="flex flex-wrap justify-center items-center gap-4">
-            <Link href="/about" className="bg-sky-500 text-slate-950 px-8 py-3 rounded-lg font-bold hover:bg-sky-400 transition-all shadow-[0_0_20px_rgba(14,165,233,0.3)]">
-              About Me
-            </Link>
-            <Link href="/statement" className="bg-slate-800 text-white px-8 py-3 rounded-lg font-bold hover:bg-slate-700 transition-colors border border-slate-700">
-              Research Statement
-            </Link>
-            <a href={profile.cvUrl} className="text-slate-300 hover:text-white px-6 py-3 font-medium transition-colors">
-              Download CV &darr;
-            </a>
+
+          <a
+            href={`mailto:${profile.email}`}
+            className="rounded-full border border-cyan-400/40 px-5 py-2.5 text-sm font-semibold text-cyan-300 transition hover:bg-cyan-400 hover:text-slate-950"
+          >
+            Let's Connect
+          </a>
+        </nav>
+      </header>
+
+      {/* HERO */}
+      <section className="relative border-b border-white/10">
+        <div className="pointer-events-none absolute -right-40 -top-40 h-[500px] w-[500px] rounded-full bg-cyan-500/10 blur-[130px]" />
+        <div className="pointer-events-none absolute -bottom-40 -left-40 h-[400px] w-[400px] rounded-full bg-blue-600/10 blur-[130px]" />
+
+        <div className="relative mx-auto grid max-w-7xl items-center gap-16 px-6 py-24 md:grid-cols-[1.4fr_0.6fr] md:py-36">
+
+          <div>
+            <div className="mb-8 inline-flex items-center gap-3 rounded-full border border-cyan-400/20 bg-cyan-400/5 px-4 py-2 text-xs font-semibold uppercase tracking-widest text-cyan-300">
+              <span className="h-2 w-2 rounded-full bg-cyan-400" />
+              Biomedical Science / Engineering / AI
+            </div>
+
+            <p className="mb-5 text-sm font-medium uppercase tracking-[0.25em] text-slate-500">
+              Hello, I am
+            </p>
+
+            <h1 className="max-w-4xl text-5xl font-bold leading-[1.1] tracking-tight text-white md:text-7xl">
+              Matthew Olushola
+              <span className="mt-2 block text-cyan-400">Oke.</span>
+            </h1>
+
+            <h2 className="mt-8 max-w-2xl text-xl font-semibold leading-relaxed text-slate-200 md:text-2xl">
+              {profile.title}
+            </h2>
+
+            <p className="mt-6 max-w-2xl text-base leading-8 text-slate-400 md:text-lg">
+              {profile.summary}
+            </p>
+
+            <div className="mt-10 flex flex-wrap gap-4">
+              <a
+                href="#projects"
+                className="rounded-lg bg-cyan-400 px-7 py-4 font-bold text-slate-950 transition hover:-translate-y-1 hover:bg-cyan-300"
+              >
+                Explore My Projects
+              </a>
+
+              <a
+                href={profile.cvUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="rounded-lg border border-white/15 px-7 py-4 font-semibold text-white transition hover:border-cyan-400 hover:text-cyan-300"
+              >
+                Download CV
+              </a>
+            </div>
+
+            <div className="mt-10 flex flex-wrap gap-6 text-sm text-slate-500">
+              <a href={profile.github} target="_blank" rel="noreferrer" className="hover:text-cyan-400">
+                GitHub
+              </a>
+              <a href={profile.linkedin} target="_blank" rel="noreferrer" className="hover:text-cyan-400">
+                LinkedIn
+              </a>
+              <a href={profile.orcid} target="_blank" rel="noreferrer" className="hover:text-cyan-400">
+                ORCID
+              </a>
+              <span>{profile.location}</span>
+            </div>
+          </div>
+
+          {/* PROFESSIONAL IDENTITY */}
+          <div className="hidden md:block">
+            <div className="rounded-3xl border border-white/10 bg-gradient-to-br from-slate-800/80 to-slate-950 p-8 shadow-2xl">
+              <div className="mb-8 flex items-center justify-between">
+                <span className="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">
+                  Professional Profile
+                </span>
+                <span className="text-2xl text-cyan-400">*</span>
+              </div>
+
+              <div className="space-y-7">
+                {[
+                  ["01", "Biomedical Research", "Medical and pharmaceutical microbiology"],
+                  ["02", "Computational Biology", "Bioinformatics and genomic analysis"],
+                  ["03", "Artificial Intelligence", "Machine learning and computer vision"],
+                  ["04", "Biomedical Engineering", "Mathematical modelling and intelligent systems"],
+                ].map(([number, title, description]) => (
+                  <div key={number} className="flex gap-4 border-b border-white/10 pb-6 last:border-0">
+                    <span className="text-sm font-bold text-cyan-400">{number}</span>
+                    <div>
+                      <h3 className="font-semibold text-white">{title}</h3>
+                      <p className="mt-1 text-sm leading-6 text-slate-500">
+                        {description}
+                      </p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+
+              <div className="mt-5 rounded-xl bg-cyan-400/5 p-5">
+                <p className="text-xs uppercase tracking-widest text-cyan-400">
+                  Research Direction
+                </p>
+                <p className="mt-2 text-sm leading-6 text-slate-300">
+                  Translating biological problems into computational and engineering solutions.
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
-      {/* INFINITE MARQUEE SLIDER */}
-      <div className="border-b border-slate-800 bg-slate-900/50 py-6 overflow-hidden flex relative">
-        <div className="absolute inset-y-0 left-0 w-24 bg-gradient-to-r from-slate-950 to-transparent z-10"></div>
-        <div className="absolute inset-y-0 right-0 w-24 bg-gradient-to-l from-slate-950 to-transparent z-10"></div>
-        
-        <div className="flex animate-marquee whitespace-nowrap gap-8 items-center text-sm font-bold tracking-wider text-slate-400 uppercase">
-          <span>Biomedical Research</span>
-          <span className="text-sky-500">•</span>
-          <span>AI & Machine Learning</span>
-          <span className="text-sky-500">•</span>
-          <span>Bioinformatics & Genomics</span>
-          <span className="text-sky-500">•</span>
-          <span>Computer Vision</span>
-          <span className="text-sky-500">•</span>
-          <span>Software Engineering</span>
-          <span className="text-sky-500">•</span>
-          <span>Biomedical Engineering</span>
-          <span className="text-sky-500">•</span>
-          <span>Digital Skills Training</span>
-          <span className="text-sky-500">•</span>
-          <span>STEM Education</span>
-          <span className="text-sky-500">•</span>
-          
-          {/* Duplicate for seamless loop */}
-          <span>Biomedical Research</span>
-          <span className="text-sky-500">•</span>
-          <span>AI & Machine Learning</span>
-          <span className="text-sky-500">•</span>
-          <span>Bioinformatics & Genomics</span>
-          <span className="text-sky-500">•</span>
-          <span>Computer Vision</span>
-          <span className="text-sky-500">•</span>
-          <span>Software Engineering</span>
-          <span className="text-sky-500">•</span>
-          <span>Biomedical Engineering</span>
-          <span className="text-sky-500">•</span>
-          <span>Digital Skills Training</span>
-          <span className="text-sky-500">•</span>
-          <span>STEM Education</span>
-          <span className="text-sky-500">•</span>
-        </div>
-      </div>
-
-      <div className="max-w-5xl mx-auto px-6 py-20 space-y-32">
-        
-        {/* HIGHLIGHTS STRIP */}
-        <section className="grid grid-cols-2 md:grid-cols-4 gap-4 border-y border-slate-800 py-10">
-          <div className="text-center">
-            <div className="text-3xl font-bold text-white mb-1">4+</div>
-            <div className="text-sm text-slate-500 font-medium">Years Lab Experience</div>
-          </div>
-          <div className="text-center border-l border-slate-800">
-            <div className="text-3xl font-bold text-white mb-1">28+</div><div className="text-sm text-slate-500 font-medium">Open Source Projects</div>
-          </div>
-          <div className="text-center border-l border-slate-800">
-            <div className="text-3xl font-bold text-white mb-1">1</div>
-            <div className="text-sm text-slate-500 font-medium">Peer-Reviewed Publication</div>
-          </div>
-          <div className="text-center border-l border-slate-800">
-            <div className="text-3xl font-bold text-white mb-1">8+</div>
-            <div className="text-sm text-slate-500 font-medium">Professional Certifications</div>
-          </div>
-        </section>
-
-        {/* PROJECTS */}
-        <section>
-          <div className="flex items-end justify-between mb-10">
-            <div>
-              <h2 className="text-3xl font-bold text-white mb-2">Selected Projects</h2>
-              <p className="text-slate-400">Where biology meets engineering and code.</p>
+      {/* PORTFOLIO STATISTICS */}
+      <section className="border-b border-white/10 bg-white/[0.02]">
+        <div className="mx-auto grid max-w-7xl grid-cols-2 gap-8 px-6 py-12 md:grid-cols-4">
+          {[
+            [String(projects.length).padStart(2, "0"), "Featured Projects"],
+            ["01", "Research Publication"],
+            [String(certifications.length).padStart(2, "0"), "Certifications"],
+            [String(education.length).padStart(2, "0"), "Academic Qualifications"],
+          ].map(([number, label]) => (
+            <div key={label} className="text-center">
+              <p className="text-4xl font-bold tracking-tight text-white">{number}</p>
+              <p className="mt-2 text-sm text-slate-500">{label}</p>
             </div>
+          ))}
+        </div>
+      </section>
+
+      {/* ABOUT */}
+      <section id="about" className="mx-auto max-w-7xl scroll-mt-24 px-6 py-24">
+        <div className="grid gap-12 md:grid-cols-[0.7fr_1.3fr]">
+          <div>
+            <p className="text-sm font-bold uppercase tracking-[0.2em] text-cyan-400">
+              01 / About Me
+            </p>
+            <h2 className="mt-5 text-4xl font-bold leading-tight text-white">
+              Where science meets technology.
+            </h2>
           </div>
+
+          <div className="space-y-6 text-base leading-8 text-slate-400">
+            <p>
+              My professional journey is rooted in medical microbiology,
+              where laboratory research introduced me to the challenges
+              of biological investigation, diagnostics and scientific analysis.
+            </p>
+            <p>
+              This foundation led me into computational biomedical engineering,
+              bioinformatics, machine learning and software development.
+              I am particularly interested in applying computational methods
+              to biological datasets and developing intelligent tools that
+              support biomedical research.
+            </p>
+            <p>
+              My work combines scientific understanding with practical
+              engineering, from computer vision systems for microbial
+              colony analysis to biomedical hardware prototypes and
+              mathematical modelling.
+            </p>
+
+            <Link
+              href="/about"
+              className="inline-block font-semibold text-cyan-400 hover:text-cyan-300"
+            >
+              Discover My Background
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* PROJECTS */}
+      <section id="projects" className="scroll-mt-24 border-y border-white/10 bg-white/[0.02]">
+        <div className="mx-auto max-w-7xl px-6 py-24">
+          <div className="mb-14 flex flex-wrap items-end justify-between gap-6">
+            <div>
+              <p className="text-sm font-bold uppercase tracking-[0.2em] text-cyan-400">
+                02 / Selected Work
+              </p>
+              <h2 className="mt-4 text-4xl font-bold text-white md:text-5xl">
+                Featured Projects
+              </h2>
+              <p className="mt-4 max-w-2xl text-slate-400">
+                Practical applications of biomedical science, engineering and computational technology.
+              </p>
+            </div>
+
+            <a href={profile.github} target="_blank" rel="noreferrer" className="text-sm font-semibold text-cyan-400 hover:text-cyan-300">
+              GitHub Profile
+            </a>
+          </div>
+
           <div className="grid gap-6 md:grid-cols-2">
-            {projects.map((p) => (
-              <Link key={p.slug} href={`/projects/${p.slug}`} className="group relative flex flex-col p-8 rounded-2xl bg-slate-900/50 border border-slate-800 hover:border-sky-500/50 hover:bg-slate-900 transition-all duration-300">
-                <div className="absolute top-0 right-0 w-32 h-32 bg-sky-500/5 rounded-bl-full -z-10 group-hover:bg-sky-500/10 transition-colors"></div>
-                <h3 className="text-xl font-bold text-white mb-3 group-hover:text-sky-400 transition-colors">{p.title}</h3>
-                <p className="text-slate-400 text-sm mb-8 flex-grow leading-relaxed">{p.shortDescription}</p>
-                <div className="flex flex-wrap gap-2 mt-auto">
-                  {p.tags.map((t) => (
-                    <span key={t} className="text-xs font-semibold bg-slate-950 text-slate-300 px-3 py-1.5 rounded-md border border-slate-800 group-hover:border-slate-700 transition-colors">
-                      {t}
+            {projects.map((project, index) => (
+              <Link
+                key={project.slug}
+                href={`/projects/${project.slug}`}
+                className="group rounded-2xl border border-white/10 bg-[#0d1422] p-7 transition duration-300 hover:-translate-y-1 hover:border-cyan-400/50 hover:bg-[#111d30]"
+              >
+                <div className="mb-8 flex items-center justify-between">
+                  <span className="text-sm font-semibold tracking-widest text-cyan-400">
+                    PROJECT / {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <span className="text-xl text-slate-500 transition group-hover:translate-x-1 group-hover:text-cyan-400">
+                    ↗
+                  </span>
+                </div>
+
+                <h3 className="text-xl font-bold leading-relaxed text-white transition group-hover:text-cyan-300">
+                  {project.title}
+                </h3>
+
+                <p className="mt-4 min-h-20 text-sm leading-7 text-slate-400">
+                  {project.shortDescription}
+                </p>
+
+                <div className="mt-7 flex flex-wrap gap-2">
+                  {project.tags.map((tag) => (
+                    <span
+                      key={tag}
+                      className="rounded-full border border-white/10 bg-white/[0.03] px-3 py-1.5 text-xs text-slate-400"
+                    >
+                      {tag}
                     </span>
                   ))}
+                </div>
+
+                <div className="mt-8 border-t border-white/10 pt-5 text-sm font-semibold text-cyan-400">
+                  Explore Project
                 </div>
               </Link>
             ))}
           </div>
-        </section>
+        </div>
+      </section>
 
-        {/* EXPERIENCE & EDUCATION */}
-        <section className="grid md:grid-cols-2 gap-16">
-          <div>
-            <h2 className="text-2xl font-bold text-white mb-8 border-b border-slate-800 pb-4">Experience</h2>
-            <div className="space-y-8 border-l border-slate-800 ml-3 pl-6">
-              {experience.map((e, i) => (
-                <div key={i} className="relative">
-                  <div className="absolute -left-[29px] top-1.5 w-2.5 h-2.5 bg-sky-500 rounded-full ring-4 ring-slate-950"></div>
-                  <h3 className="font-bold text-white text-lg">{e.role}</h3>
-                  <p className="text-sky-400 text-sm font-medium mb-1">{e.org}</p>
-                  <p className="text-slate-500 text-xs font-semibold mb-3 tracking-wide uppercase">{e.period}</p>
-                  <ul className="space-y-2 text-sm text-slate-400 leading-relaxed list-disc list-outside ml-4">
-                    {e.bullets.map((b, j) => <li key={j}>{b}</li>)}
-                  </ul>
-                </div>
-              ))}
-            </div>
-          </div>
+      {/* EXPERIENCE */}
+      <section id="experience" className="mx-auto max-w-7xl scroll-mt-24 px-6 py-24">
+        <div className="mb-14">
+          <p className="text-sm font-bold uppercase tracking-[0.2em] text-cyan-400">
+            03 / Career
+          </p>
+          <h2 className="mt-4 text-4xl font-bold text-white">
+            Professional Experience
+          </h2>
+          <p className="mt-4 text-slate-400">
+            Research, laboratory and professional experience.
+          </p>
+        </div>
 
-          <div>
-            <h2 className="text-2xl font-bold text-white mb-8 border-b border-slate-800 pb-4">Education</h2>
-            <div className="space-y-6">
-              {education.map((ed, i) => (
-                <div key={i} className="p-6 rounded-2xl bg-slate-900/50 border border-slate-800">
-                  <h3 className="font-bold text-white text-lg">{ed.degree}</h3>
-                  <p className="text-sky-400 text-sm font-medium mb-1">{ed.school}</p>
-                  <p className="text-slate-500 text-xs font-semibold mb-3 tracking-wide uppercase">{ed.period}</p>
-                  {ed.detail && <p className="text-slate-400 text-sm leading-relaxed">{ed.detail}</p>}
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
+        <div className="max-w-4xl space-y-10 border-l border-white/10 pl-7 md:pl-10">
+          {experience.map((item, index) => (
+            <article key={`${item.role}-${index}`} className="relative">
+              <span className="absolute -left-[33px] top-2 h-3 w-3 rounded-full border-2 border-cyan-400 bg-[#080d18] md:-left-[45px]" />
 
-        {/* SKILLS */}
-        <section>
-          <h2 className="text-2xl font-bold text-white mb-8 border-b border-slate-800 pb-4">Technical Skills</h2>
-          <div className="grid md:grid-cols-2 gap-x-12 gap-y-8">
-            {skills.map((group) => (
-              <div key={group.category}>
-                <h3 className="text-sm font-bold text-sky-400 mb-3 uppercase tracking-wider">{group.category}</h3>
-                <div className="flex flex-wrap gap-2">
-                  {group.items.map(item => (
-                    <span key={item} className="text-sm text-slate-300 bg-slate-900 px-3 py-1.5 rounded-lg border border-slate-800">
-                      {item}
-                    </span>
-                  ))}
-                </div>
-              </div>
+              <p className="text-xs font-bold uppercase tracking-widest text-cyan-400">
+                {item.period}
+              </p>
+
+              <h3 className="mt-3 text-xl font-bold text-white">
+                {item.role}
+              </h3>
+
+              <p className="mt-1 text-sm font-medium text-slate-400">
+                {item.org}
+              </p>
+
+              <ul className="mt-5 space-y-3 text-sm leading-7 text-slate-400">
+                {item.bullets.map((bullet, i) => (
+                  <li key={i} className="flex gap-3">
+                    <span className="text-cyan-400">-</span>
+                    {bullet}
+                  </li>
+                ))}
+              </ul>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      {/* EDUCATION */}
+      <section className="border-y border-white/10 bg-white/[0.02]">
+        <div className="mx-auto max-w-7xl px-6 py-24">
+          <p className="text-sm font-bold uppercase tracking-[0.2em] text-cyan-400">
+            04 / Academic Background
+          </p>
+          <h2 className="mt-4 text-4xl font-bold text-white">
+            Education & Qualifications
+          </h2>
+
+          <div className="mt-12 grid gap-5 md:grid-cols-3">
+            {education.map((item, index) => (
+              <article key={index} className="rounded-2xl border border-white/10 bg-[#0d1422] p-7">
+                <p className="text-xs font-bold uppercase tracking-widest text-cyan-400">
+                  {item.period}
+                </p>
+                <h3 className="mt-5 text-lg font-bold leading-7 text-white">
+                  {item.degree}
+                </h3>
+                <p className="mt-3 text-sm text-slate-400">{item.school}</p>
+                {item.detail && (
+                  <p className="mt-5 border-t border-white/10 pt-5 text-sm leading-7 text-slate-500">
+                    {item.detail}
+                  </p>
+                )}
+              </article>
             ))}
           </div>
-        </section>
+        </div>
+      </section>
 
-        {/* RESEARCH & CERTIFICATIONS */}
-        <section className="grid md:grid-cols-2 gap-16">
-          <div>
-            <h2 className="text-2xl font-bold text-white mb-8 border-b border-slate-800 pb-4">Research Interests</h2>
-            <ul className="space-y-3">
-              {researchInterests.map((interest, i) => (
-                <li key={i} className="flex items-start gap-3 text-slate-300 hover:text-sky-400 transition-colors">
-                  <span className="text-sky-500 mt-1">&#9642;</span>
-                  <Link href="/research" className="font-medium">{interest.title}</Link>
-                </li>
-              ))}
-            </ul>
+      {/* SKILLS */}
+      <section className="mx-auto max-w-7xl px-6 py-24">
+        <p className="text-sm font-bold uppercase tracking-[0.2em] text-cyan-400">
+          05 / Capabilities
+        </p>
+        <h2 className="mt-4 text-4xl font-bold text-white">
+          Technical Expertise
+        </h2>
+        <p className="mt-4 max-w-2xl leading-7 text-slate-400">
+          Laboratory competencies, computational tools and engineering knowledge.
+        </p>
+
+        <div className="mt-12 grid gap-10 md:grid-cols-2">
+          {skills.map((group) => (
+            <div key={group.category}>
+              <h3 className="mb-5 text-sm font-bold uppercase tracking-wider text-cyan-400">
+                {group.category}
+              </h3>
+              <div className="flex flex-wrap gap-3">
+                {group.items.map((item) => (
+                  <span
+                    key={item}
+                    className="rounded-lg border border-white/10 bg-white/[0.03] px-4 py-2.5 text-sm text-slate-300 transition hover:border-cyan-400/40 hover:text-white"
+                  >
+                    {item}
+                  </span>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* RESEARCH */}
+      <section id="research" className="scroll-mt-24 border-y border-white/10 bg-white/[0.02]">
+        <div className="mx-auto max-w-7xl px-6 py-24">
+          <p className="text-sm font-bold uppercase tracking-[0.2em] text-cyan-400">
+            06 / Academic Research
+          </p>
+          <h2 className="mt-4 text-4xl font-bold text-white">
+            Research & Publications
+          </h2>
+
+          <div className="mt-12 grid gap-8 md:grid-cols-2">
+            <div className="rounded-2xl border border-white/10 bg-[#0d1422] p-8">
+              <p className="text-xs font-bold uppercase tracking-widest text-cyan-400">
+                Peer-Reviewed Publication / 2025
+              </p>
+              <h3 className="mt-5 text-xl font-bold leading-8 text-white">
+                {publication.citation}
+              </h3>
+              <a
+                href={publication.doi}
+                target="_blank"
+                rel="noreferrer"
+                className="mt-8 inline-block font-semibold text-cyan-400 hover:text-cyan-300"
+              >
+                View Publication
+              </a>
+            </div>
+
+            <div className="rounded-2xl border border-white/10 bg-[#0d1422] p-8">
+              <h3 className="text-xl font-bold text-white">
+                Research Interests
+              </h3>
+              <div className="mt-7 space-y-5">
+                {researchInterests.map((interest) => (
+                  <div key={interest.title}>
+                    <h4 className="font-semibold text-slate-200">
+                      {interest.title}
+                    </h4>
+                    <p className="mt-1 text-sm leading-6 text-slate-500">
+                      {interest.desc}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
           </div>
 
-          <div>
-            <h2 className="text-2xl font-bold text-white mb-8 border-b border-slate-800 pb-4">Certifications & Training</h2>
-            <ul className="space-y-3">
-              {certifications.map((cert, i) => (
-                <li key={i} className="flex items-start gap-3 text-slate-400 text-sm">
-                  <span className="text-sky-500 mt-1">&#9642;</span>
+          <div className="mt-8 rounded-2xl border border-white/10 bg-[#0d1422] p-8">
+            <h3 className="text-xl font-bold text-white">
+              Professional Certifications
+            </h3>
+            <div className="mt-6 grid gap-4 md:grid-cols-2">
+              {certifications.map((cert) => (
+                <div key={cert} className="flex gap-3 text-sm text-slate-400">
+                  <span className="text-cyan-400">*</span>
                   {cert}
-                </li>
+                </div>
               ))}
-            </ul>
+            </div>
           </div>
-        </section>
+        </div>
+      </section>
 
-        {/* PUBLICATION */}
-        <section>
-          <h2 className="text-2xl font-bold text-white mb-8 border-b border-slate-800 pb-4">Publication</h2>
-          <div className="p-8 rounded-2xl bg-gradient-to-br from-slate-900 to-slate-900/50 border border-slate-800 hover:border-sky-500/30 transition-colors">
-            <p className="text-slate-300 leading-relaxed text-sm md:text-base mb-6 font-medium">
-              {publication.citation}
-            </p>
-            <a href={publication.doi} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-sm font-bold text-sky-400 hover:text-sky-300 bg-sky-500/10 px-4 py-2 rounded-lg transition-colors">
-              Read Paper (DOI) &rarr;
-            </a>
-          </div>
-        </section>
+      {/* CONTACT */}
+      <section id="contact" className="scroll-mt-24 px-6 py-28">
+        <div className="mx-auto max-w-5xl rounded-3xl border border-cyan-400/20 bg-gradient-to-br from-cyan-500/10 to-blue-500/5 p-10 text-center md:p-16">
+          <p className="text-sm font-bold uppercase tracking-[0.2em] text-cyan-400">
+            07 / Get In Touch
+          </p>
 
-      </div>
+          <h2 className="mt-6 text-4xl font-bold text-white md:text-5xl">
+            Let's build something meaningful.
+          </h2>
+
+          <p className="mx-auto mt-6 max-w-2xl leading-8 text-slate-400">
+            I welcome opportunities for biomedical research,
+            engineering collaboration, computational biology,
+            academic development and technology innovation.
+          </p>
+
+          <a
+            href={`mailto:${profile.email}`}
+            className="mt-9 inline-block rounded-lg bg-cyan-400 px-8 py-4 font-bold text-slate-950 transition hover:bg-cyan-300"
+          >
+            Contact Me
+          </a>
+
+          <p className="mt-8 text-sm text-slate-500">
+            {profile.location} / {profile.email}
+          </p>
+        </div>
+      </section>
+
     </main>
   );
 }
