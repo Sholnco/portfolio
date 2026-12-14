@@ -44,7 +44,7 @@ export const projects = [
   
   {
     slug: "ayotayo-cbt-platform",
-    image: "/images/ayotayo-cbt-platform.jpg",
+    image: "/images/ayotayo-cbt-platform.png",
     title: "Ayotayo Schools CBT & School Management Platform",
     shortDescription:
       "Live full-stack school portal for computer-based testing, automated WAEC/JAMB-aligned report cards, student promotion, and class management (1000+ active users).",
