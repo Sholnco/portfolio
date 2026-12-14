@@ -111,7 +111,7 @@ export const projects = [
 export const experience = [
   
   {
-    role: "IT Systems Manager",
+    role: "IT Systems Manager (Part-time)",
     org: "Ayotayo Schools, Lagos",
     period: "Jan 2026 - Present",
     bullets: [
