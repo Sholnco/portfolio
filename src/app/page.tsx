@@ -1,4 +1,4 @@
-﻿import Link from "next/link";
+import Link from "next/link";
 import {
   profile,
   skills,
@@ -14,7 +14,7 @@ const sections = [
   { label: "About", href: "#about" },
   { label: "Projects", href: "#projects" },
   { label: "Research", href: "#research" },
-  { label: "Experience", href: "#experience" },
+  { label: "Experience", href: "#experience" },`n  { label: "Gallery", href: "/gallery" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -33,7 +33,7 @@ export default function Home() {
             {sections.map((item) => (
               <a
                 key={item.label}
-                href={item.href}
+                href={item.href.startsWith("#") ? item.href : undefined} {...(!item.href.startsWith("#") && { href: item.href })}
                 className="text-sm font-medium text-slate-400 transition hover:text-cyan-400"
               >
                 {item.label}
