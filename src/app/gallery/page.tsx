@@ -5,10 +5,8 @@ export default function GalleryPage() {
   // We will hardcode the image paths here. 
   // You just need to drop the files into public/images/ and add their names here.
   const images = [
-    { src: "/images/lab-work-1.jpg", alt: "Laboratory Work", caption: "Microbiological analysis and diagnostics" },
     { src: "/images/bccas-screenshot.jpg", alt: "BCCAS Interface", caption: "BCCAS Colony Analysis System" },
     { src: "/images/incubator.jpg", alt: "Incubator Prototype", caption: "Low-cost biomedical incubator prototype" },
-    { src: "/images/lab-work-2.jpg", alt: "Lab Setup", caption: "Pharmaceutical Microbiology Research" },
   ];
 
   return (
