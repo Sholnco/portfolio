@@ -25,11 +25,12 @@ export default function GalleryPage() {
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
           {images.map((img, i) => (
             <div key={i} className="group relative flex flex-col rounded-xl overflow-hidden border border-white/10 bg-[#0f172a] hover:border-cyan-500/50 transition-all duration-300">
-              <div className="aspect-[4/3] relative overflow-hidden bg-slate-800 flex items-center justify-center">
+              {/* Increased height and used object-contain so nothing is cropped */}
+              <div className="aspect-[3/4] relative overflow-hidden bg-black flex items-center justify-center">
                 <img 
                   src={img.src} 
                   alt={img.alt} 
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
                 />
               </div>
               <div className="p-4 border-t border-white/10">
