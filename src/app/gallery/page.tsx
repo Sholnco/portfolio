@@ -2,9 +2,9 @@ import Link from "next/link";
 
 export default function GalleryPage() {
   const images = [
-    { src: "/images/biosafety-cabinet-work.jpg", alt: "Biosafety Cabinet Work", caption: "Aseptic microbiological work inside a biosafety cabinet" },
-    { src: "/images/lab-ppe-portrait.jpg", alt: "Laboratory PPE", caption: "Full biosafety PPE: respirator, goggles, gown, and gloves" },
-    { src: "/images/tb-diagnostics-lab.jpg", alt: "TB Diagnostics Lab", caption: "Tuberculosis and AFB smear diagnostics station" },
+    { src: "/images/biosafety-cabinet-work.jpg.jpg", alt: "Biosafety Cabinet Work", caption: "Aseptic microbiological work inside a biosafety cabinet" },
+    { src: "/images/lab-ppe-portrait.jpg.jpg", alt: "Laboratory PPE", caption: "Full biosafety PPE: respirator, goggles, gown, and gloves" },
+    { src: "/images/tb-diagnostics-lab.jpg.jpg", alt: "TB Diagnostics Lab", caption: "Tuberculosis and AFB smear diagnostics station" },
     { src: "/images/BCCAS_porject.jpg", alt: "BCCAS Interface", caption: "BCCAS Colony Analysis System" },
     { src: "/images/incubator.jpg", alt: "Incubator Prototype", caption: "Low-cost biomedical incubator prototype" },
     { src: "/images/medlocator.png", alt: "MedLocateNG", caption: "Healthcare Discovery Platform" },
