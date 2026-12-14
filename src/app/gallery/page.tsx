@@ -2,13 +2,10 @@ import Link from "next/link";
 import Image from "next/image";
 
 export default function GalleryPage() {
-  // Add your images here. Ensure they are in the public/images folder.
   const images = [
     { src: "/images/bccas-screenshot.jpg", alt: "BCCAS Interface", caption: "BCCAS Colony Analysis System" },
     { src: "/images/incubator.jpg", alt: "Incubator Prototype", caption: "Low-cost biomedical incubator prototype" },
     { src: "/images/medlocate-ng.png", alt: "MedLocateNG", caption: "Healthcare Discovery Platform" },
-    // You can add more placeholders here for future images:
-    // { src: "/images/lab-work-1.jpg", alt: "Lab Work", caption: "Microbiology Research" },
   ];
 
   return (
@@ -23,7 +20,6 @@ export default function GalleryPage() {
           A visual look at my laboratory research, software projects, and engineering prototypes.
         </p>
 
-        {/* Grid layout that keeps images tidy and well-spaced */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {images.map((img, i) => (
             <div key={i} className="group relative flex flex-col rounded-2xl overflow-hidden border border-white/10 bg-[#0f172a] hover:border-cyan-500/50 transition-all duration-300">
