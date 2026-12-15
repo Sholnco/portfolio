@@ -12,7 +12,7 @@ export default function ReadMoreSummary({ text }: { text: string }) {
   return (
     <div className="mt-6 max-w-2xl text-slate-300 leading-relaxed">
       {shown.map((para, i) => (
-        <p key={i} className="mb-3 text-base leading-8">
+        <p key={i} className="mb-3 text-base leading-8 text-justify">
           {para}
         </p>
       ))}

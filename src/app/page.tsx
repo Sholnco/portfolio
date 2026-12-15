@@ -90,7 +90,7 @@ export default function Home() {
               {profile.title}
             </h2>
 
-            <ReadMoreSummary text={fullSummary} />
+            <div className="text-justify"><ReadMoreSummary text={fullSummary} /></div>
 
             <div className="mt-6 flex flex-wrap gap-3 sm:gap-4">
               <a
