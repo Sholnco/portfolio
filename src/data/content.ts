@@ -130,20 +130,7 @@ export const projects = [
 ];
 
 export const experience = [
-  
   {
-    role: "IT Systems Manager (Part-time)",
-    org: "Ayotayo Schools, Lagos",
-    period: "Jan 2026 - Present",
-    bullets: [
-      "Designed and deployed the school's Computer-Based Testing (CBT) and school management web platform (1000+ active users, WAEC/JAMB-aligned grading, auto-grading exams, report cards, and class promotion).",
-      "Spearheaded the deployment and administration of the Computer-Based Testing (CBT) platform, ensuring 99.9% uptime during high-stakes examinations.",
-      "Oversaw backend database operations, managing user profiles, exam records, and data security protocols.",
-      "Directed hardware provisioning and network infrastructure, configuring examination laptops over a secure LAN.",
-      "Supervised technical readiness and live exam support, troubleshooting system bottlenecks in real time.",
-    ],
-  },
-{
     role: "Research Intern - Pharmaceutical Microbiology & Biotechnology",
     org: "University of Lagos College of Medicine",
     period: "Oct 2026 - Present",
@@ -153,6 +140,18 @@ export const experience = [
     ],
   },
   {
+    role: "IT Systems Manager (Part-time)",
+    org: "Ayotayo Schools, Lagos",
+    period: "Jan 2026 - Present",
+    bullets: [
+      "Designed and deployed the school's Computer-Based Testing (CBT) and school management web platform (1000+ active users, WAEC/JAMB-aligned grading, auto-grading exams, report cards, and class promotion).",
+      "Spearheaded the deployment and administration of the CBT platform, ensuring 99.9% uptime during high-stakes examinations.",
+      "Oversaw backend database operations, managing user profiles, exam records, and data security protocols.",
+      "Directed hardware provisioning and network infrastructure, configuring examination laptops over a secure LAN.",
+      "Supervised technical readiness and live exam support, troubleshooting system bottlenecks in real time.",
+    ],
+  },
+{
     role: "Research Intern - Genomics & Bioinformatics",
     org: "Genomac Institute Inc. - Remote",
     period: "May 2025 - Aug 2025",
