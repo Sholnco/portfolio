@@ -130,7 +130,7 @@ export default function Home() {
               <div>
                 <p className="text-[11px] uppercase tracking-wider text-slate-500">Primary Focus</p>
                 <p className="mt-0.5 font-semibold text-white">
-                  Biomedical AI & Software Engineer
+                  Biomedical Scientist & Engineer | Biotechnology, AI & Software Engineering
                 </p>
               </div>
 
