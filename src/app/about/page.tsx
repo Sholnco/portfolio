@@ -88,7 +88,7 @@ export default function AboutPage() {
               Beyond laboratory research and software development, I enjoy teaching, mentoring and supporting students in science, mathematics, artificial intelligence and programming.
             </p>
             <p className="mt-4">
-              With a background in education and technology, I am particularly interested in developing digital learning solutions that make scientific and technical subjects more accessible, practical and engaging.
+              With my trainings and experiences, I am particularly interested in developing digital learning solutions that make scientific and technical subjects more accessible, practical and engaging.
             </p>
           </section>
 
