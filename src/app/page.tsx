@@ -127,11 +127,13 @@ export default function Home() {
               </div>
 
               <div className="space-y-7">
-                {[
-                  ["01", "Biomedical Research", "Medical and pharmaceutical microbiology"],
-                  ["02", "Computational Biology", "Bioinformatics and genomic analysis"],
-                  ["03", "Artificial Intelligence", "Machine learning and computer vision"],
-                  ["04", "Biomedical Engineering", "Mathematical modelling and intelligent systems"],
+                                {[
+                  ["01", "Microbiology & Wet-Lab Research", "Laboratory investigations, bacteriology, parasitology and experimental research."],
+                  ["02", "Biomedical Engineering", "Medical devices, instrumentation, prototyping and biomedical technology."],
+                  ["03", "Data Science", "Statistical analysis, data analytics, visualisation and scientific interpretation."],
+                  ["04", "Bioinformatics", "Genomics, sequence analysis and computational biology."],
+                  ["05", "Artificial Intelligence & Machine Learning", "Predictive modelling, computer vision and intelligent biomedical applications."],
+                  ["06", "Software Engineering", "Programming, application development, automation, production systems and scientific software."],
                 ].map(([number, title, description]) => (
                   <div key={number} className="flex gap-4 border-b border-white/10 pb-6 last:border-0">
                     <span className="text-sm font-bold text-cyan-400">{number}</span>
