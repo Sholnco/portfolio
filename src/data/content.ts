@@ -9,7 +9,7 @@ export const profile = {
   github: "https://github.com/Sholnco",
   orcid: "https://orcid.org/0000-0002-5307-0446",
   summary:
-    "Biomedical scientist and engineer with a B.Sc. in Microbiology, a PGD in Biomedical Engineering, and ongoing B.Sc. studies in Computer Science (Software Engineering & AI). Focused on developing computational and intelligent solutions for biomedical research, healthcare technology, biological data analysis, and laboratory science - integrating wet-lab microbiology, biomedical instrumentation, AI/ML, data science, software engineering, and bioinformatics.",
+    "Biomedical Scientist with an academic background in Medical Microbiology and Biomedical Engineering, complemented by professional training in Software Development, Data Science, Machine Learning and Bioinformatics. Currently pursuing a BSc in Computer Science, focusing on Software Engineering and Artificial Intelligence. Professional interests lie at the intersection of biomedical science, biotechnology research, biomedical engineering and computational technology - combining biological systems and laboratory investigations with programming, data analysis and computational methods. Developing expertise across Microbiology & Laboratory Research, Biomedical Engineering, Data Science & Analytics, Bioinformatics & Computational Biology, Artificial Intelligence & Machine Learning, and Software Engineering & Development. Long-term goal: integrate wet-lab science, computational research and engineering innovation to contribute to scientific discovery, biomedical technology development and practical solutions to real-world biological and healthcare challenges.",
   cvUrl: "/cv.pdf",
 };
 
