@@ -2,7 +2,7 @@
 import { useState } from "react";
 import Link from "next/link";
 
-const links = [
+const navLinks = [
   { label: "About", href: "#about" },
   { label: "Projects", href: "#projects" },
   { label: "Research", href: "#research" },
@@ -19,8 +19,8 @@ export default function MobileNav() {
     <div className="flex items-center md:hidden">
       <button
         onClick={() => setOpen(!open)}
-        aria-label="Menu"
-        className="rounded-lg border border-white/10 p-2 text-slate-300 hover:text-white"
+        aria-label="Toggle Menu"
+        className="rounded-lg border border-white/10 p-2 text-slate-300 hover:text-cyan-400"
       >
         <svg className="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           {open ? (
@@ -30,10 +30,11 @@ export default function MobileNav() {
           )}
         </svg>
       </button>
+
       {open && (
-        <div className="absolute left-0 right-0 top-full z-50 border-b border-white/10 bg-[#080d18]/95 backdrop-blur-xl px-6 py-4 shadow-xl">
+        <div className="absolute left-0 right-0 top-full z-50 border-b border-white/10 bg-[#080d18]/95 px-6 py-4 shadow-xl backdrop-blur-xl">
           <div className="flex flex-col gap-4">
-            {links.map((item) =>
+            {navLinks.map((item) =>
               item.href.startsWith("#") ? (
                 <a key={item.label} href={item.href} onClick={() => setOpen(false)} className="text-sm font-medium text-slate-300 hover:text-cyan-400">
                   {item.label}
