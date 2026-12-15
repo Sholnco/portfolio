@@ -1,6 +1,6 @@
 export const profile = {
   name: "Matthew Olushola Oke",
-  title: "Biomedical Scientist | Research, Engineering & Technology Innovation",
+  title: "Biomedical Scientist & Engineer | Biotechnology, AI & Software Engineering",
   subtitle: "AI/ML • Bioinformatics • Software",
   location: "Lagos, Nigeria",
   email: "matthewolushola@gmail.com",
