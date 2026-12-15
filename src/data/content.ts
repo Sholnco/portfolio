@@ -1,7 +1,7 @@
 export const profile = {
   name: "Matthew Olushola Oke",
-  title: "Biomedical Scientist, Engineer & Researcher",
-  subtitle: "AI/ML • Bioinformatics • Software",
+  title: "Biomedical Scientist | Research, Engineering & Technology Innovation",
+  subtitle: "Biomedical Scientist | Research, Engineering & Technology Innovation",
   location: "Lagos, Nigeria",
   email: "matthewolushola@gmail.com",
   phone: "+234 813 055 8720",
@@ -45,7 +45,7 @@ export const projects = [
   {
     slug: "ayotayo-cbt-platform",
     image: "/images/ayotayo-cbt-platform.png",
-    title: "Ayotayo Schools CBT & School Management Platform",
+    title: "Biomedical Scientist | Research, Engineering & Technology Innovation",
     shortDescription:
       "Live full-stack school portal for computer-based testing, automated WAEC/JAMB-aligned report cards, student promotion, and class management (1000+ active users).",
     tags: ["Web App", "Full-Stack", "EdTech", "CBT", "Vercel"],
@@ -64,7 +64,7 @@ export const projects = [
   },
 {
     slug: "bccas",
-    title: "Biological Colony Chamber Analysis System (BCCAS)",
+    title: "Biomedical Scientist | Research, Engineering & Technology Innovation",
     shortDescription: "Computer-vision system that automatically detects, counts, and analyses microbial colonies from laboratory plate images.",
     tags: ["Python", "OpenCV", "Machine Learning", "Microbiology"],
     problem: "Manual microbial colony counting is slow, subjective, and error-prone. Laboratory workflows need a consistent, automated method for quantifying colonies from plate images.",
@@ -77,7 +77,7 @@ export const projects = [
   },
   {
     slug: "t2dm-model",
-    title: "T2DM Computational Biomedical Model",
+    title: "Biomedical Scientist | Research, Engineering & Technology Innovation",
     shortDescription: "Differential-equation model of glucose-insulin dynamics in Type 2 Diabetes Mellitus, solved numerically with RK4.",
     tags: ["Python", "Numerical Methods", "Biomedical Modelling", "RK4"],
     problem: "Understanding glucose-insulin dynamics in Type 2 Diabetes requires modelling how physiological variables change over time - useful for computational analysis of the disease.",
@@ -90,7 +90,7 @@ export const projects = [
   },
   {
     slug: "biomedical-incubator",
-    title: "Biomedical Incubator Design Project",
+    title: "Biomedical Scientist | Research, Engineering & Technology Innovation",
     shortDescription: "Low-cost working biomedical incubator prototype featuring temperature stabilization, forced-air heat distribution, and independent environmental monitoring.",
     tags: ["Biomedical Engineering", "Electrical Work", "Hardware", "Lab Equipment"],
     problem: "Standard laboratory incubators are expensive and often out of reach for low-resource laboratories, creating a need for a reliable, low-cost alternative for maintaining cell and microbial cultures.",
@@ -103,7 +103,7 @@ export const projects = [
   },
   {
     slug: "psychosis-device",
-    title: "Offline-First Support Device for Psychosis Management",
+    title: "Biomedical Scientist | Research, Engineering & Technology Innovation",
     shortDescription: "ESP32-S3 wearable/desktop device delivering medication reminders, symptom check-ins, and a rule-based assistant.",
     tags: ["ESP32-S3", "Embedded C", "Healthcare Tech"],
     problem: "Patients managing psychosis/schizophrenia need reliable support between clinical visits - medication reminders and symptom tracking - without dependence on internet connectivity.",
@@ -116,7 +116,7 @@ export const projects = [
   },
   {
     slug: "medlocate-ng",
-    title: "MedLocateNG - Healthcare Discovery Platform",
+    title: "Biomedical Scientist | Research, Engineering & Technology Innovation",
     shortDescription: "A web platform to help Nigerians find nearby hospitals, pharmacies, blood banks, and doctors, providing directions and real-time facility information.",
     tags: ["Software Engineering", "Web App", "Healthcare Tech", "UI/UX"],
     problem: "In emergency situations or when living in remote areas, finding a functioning hospital, blood bank, or pharmacy quickly is difficult. There is a lack of centralized, accessible information regarding facility locations and contacts across all 36 Nigerian states.",
@@ -209,17 +209,17 @@ export const publication = {
 };
 
 export const researchInterests = [
-  { title: "Medical & Biomedical Research", desc: "Laboratory-based investigation of biomedical and health-related problems." },
-  { title: "Pharmaceutical Microbiology & Biotechnology", desc: "Microbiological research relevant to pharmaceutical and biotechnology applications." },
-  { title: "Clinical & Medical Laboratory Research", desc: "Laboratory investigation, diagnostic methods, biological data, and evidence-based biomedical research." },
-  { title: "Computational Microbiology", desc: "Integration of microbiological experimentation with computational analysis and quantitative methods." },
-  { title: "Biomedical AI & Machine Learning", desc: "Development and application of AI/ML methods to biomedical and laboratory problems." },
-  { title: "Bioinformatics & Computational Biology", desc: "Computational analysis of biological data, genomics, and molecular information." },
-  { title: "Biomedical Image Analysis & Computer Vision", desc: "Image-based analysis of microbial and biomedical specimens and laboratory data." },
-  { title: "Laboratory Automation & Intelligent Systems", desc: "Development of computational and engineering approaches for improving laboratory workflows and analysis." },
-  { title: "Biomedical Data Science", desc: "Statistical analysis, predictive modelling, and data-driven approaches to biomedical research." },
-  { title: "Antimicrobial & Infectious Disease Research", desc: "Microbiological and computational approaches to antimicrobial activity, microbial analysis, and infectious disease research." },
-  { title: "Biomedical Engineering & Modelling", desc: "Application of engineering, mathematical, and computational methods to biomedical systems and research." }
+  { title: "Biomedical Scientist | Research, Engineering & Technology Innovation", desc: "Laboratory-based investigation of biomedical and health-related problems." },
+  { title: "Biomedical Scientist | Research, Engineering & Technology Innovation", desc: "Microbiological research relevant to pharmaceutical and biotechnology applications." },
+  { title: "Biomedical Scientist | Research, Engineering & Technology Innovation", desc: "Laboratory investigation, diagnostic methods, biological data, and evidence-based biomedical research." },
+  { title: "Biomedical Scientist | Research, Engineering & Technology Innovation", desc: "Integration of microbiological experimentation with computational analysis and quantitative methods." },
+  { title: "Biomedical Scientist | Research, Engineering & Technology Innovation", desc: "Development and application of AI/ML methods to biomedical and laboratory problems." },
+  { title: "Biomedical Scientist | Research, Engineering & Technology Innovation", desc: "Computational analysis of biological data, genomics, and molecular information." },
+  { title: "Biomedical Scientist | Research, Engineering & Technology Innovation", desc: "Image-based analysis of microbial and biomedical specimens and laboratory data." },
+  { title: "Biomedical Scientist | Research, Engineering & Technology Innovation", desc: "Development of computational and engineering approaches for improving laboratory workflows and analysis." },
+  { title: "Biomedical Scientist | Research, Engineering & Technology Innovation", desc: "Statistical analysis, predictive modelling, and data-driven approaches to biomedical research." },
+  { title: "Biomedical Scientist | Research, Engineering & Technology Innovation", desc: "Microbiological and computational approaches to antimicrobial activity, microbial analysis, and infectious disease research." },
+  { title: "Biomedical Scientist | Research, Engineering & Technology Innovation", desc: "Application of engineering, mathematical, and computational methods to biomedical systems and research." }
 ];
 
 export const certifications = [

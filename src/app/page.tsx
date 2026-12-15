@@ -64,7 +64,7 @@ export default function Home() {
           <div>
             <div className="mb-8 inline-flex items-center gap-3 rounded-full border border-cyan-400/20 bg-cyan-400/5 px-4 py-2 text-xs font-semibold uppercase tracking-widest text-cyan-300">
               <span className="h-2 w-2 rounded-full bg-cyan-400" />
-              Biomedical Science / Engineering / AI
+              BIOMEDICAL SCIENCE / ENGINEERING / AI
             </div>
 
             <p className="mb-5 text-sm font-medium uppercase tracking-[0.25em] text-slate-500">
@@ -150,8 +150,7 @@ export default function Home() {
                   Research Direction
                 </p>
                 <p className="mt-2 text-sm leading-6 text-slate-300">
-                  Translating biological problems into computational and engineering solutions.
-                </p>
+                  Prioritized direction: AI-driven computational biology and biomedical engineering - developing intelligent computational and engineering solutions for biomedical research, healthcare technology, biological data analysis, and laboratory science.</p>
               </div>
             </div>
           </div>
