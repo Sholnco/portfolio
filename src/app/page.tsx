@@ -1,6 +1,8 @@
 import Link from "next/link";
+import ReadMoreSummary from "@/components/ReadMoreSummary";
 import {
   profile, skills, projects, experience, education, publication, researchInterests, certifications,
+  fullSummary,
 } from "@/data/content";
 import MobileNav from "@/components/MobileNav";
 
@@ -72,7 +74,7 @@ export default function Home() {
             </h2>
 
             <p className="mt-4 text-sm leading-7 text-slate-400 sm:mt-6 sm:text-base md:text-lg">
-              {profile.summary}
+              <ReadMoreSummary text={fullSummary} />
             </p>
 
             <div className="mt-8 flex flex-wrap gap-3 sm:mt-10 sm:gap-4">
