@@ -38,32 +38,40 @@ export const skills = [
   {
     category: "Laboratory & Biomedical Science",
     items: ["Medical Microbiology", "Pharmaceutical Microbiology", "Biotechnology", "Microbial Analysis", "Laboratory Diagnostics", "Antimicrobial Testing", "Specimen Handling", "Laboratory Safety"],
+    level: "Advanced",
   },
   {
     category: "Programming & Software",
     items: ["Python", "SQL", "API Development", "Database Management", "Automated Testing", "Software Architecture", "Git/GitHub", "Vercel Deployment"],
+    level: "Proficient",
   },
   {
     category: "AI & Data Science",
     items: ["Machine Learning", "Computer Vision", "OpenCV", "Predictive Analytics", "Statistical Data Analysis", "Pandas", "NumPy", "scikit-learn", "Data Visualization"],
+    level: "Proficient",
   },
   {
     category: "Bioinformatics & Computational Biology",
     items: ["Bioinformatics", "Comparative Genomics", "Viral Genomics", "Sequence Analysis", "DNA/RNA Data Analysis"],
+    level: "Proficient",
   },
   {
     category: "Biomedical Engineering & Modelling",
     items: ["Computational Biomedical Engineering", "Biomedical Mathematical Modelling", "Differential-Equation Modelling", "Numerical Methods (RK4)"],
+    level: "Proficient",
   },
   {
     category: "Tools",
     items: ["Power BI", "Microsoft Excel", "Git/GitHub", "Linux"],
+    level: "Advanced",
   },
 ];
 
 export const projects = [
   {
     slug: "ayotayo-cbt-platform",
+    stack: "Next.js, API routes, database-backed records, Vercel",
+    outcome: "1000+ active users, 99.9% exam uptime, automated report cards and CBT grading",
     title: "Ayotayo Schools CBT & School Management Platform",
     shortDescription: "Live full-stack school portal for computer-based testing, automated WAEC/JAMB-aligned report cards, student promotion, and class management (1000+ active users).",
     tags: ["Web App", "Full-Stack", "API", "Database", "EdTech", "Vercel"],
@@ -77,6 +85,8 @@ export const projects = [
   },
   {
     slug: "bccas",
+    stack: "Python, OpenCV, scikit-learn, image processing, desktop/mobile UI",
+    outcome: "Automated microbial colony detection and counting; calibration & QC validated",
     title: "Biological Colony Chamber Analysis System (BCCAS v7)",
     shortDescription: "Desktop and mobile-compatible computer-vision system for automated microbial colony detection, counting, and laboratory workflow management (v7).",
     tags: ["Python", "OpenCV", "Machine Learning", "Computer Vision", "Desktop/Mobile"],
@@ -189,25 +199,44 @@ export const experience = [
       "Coordinated corps members and facilitated communication between NYSC, community leaders, and project teams.",
     ],
   },
+
+  {
+    role: "Undergraduate Research Student - Antimicrobial Research",
+    org: "Olabisi Onabanjo University",
+    period: "Sep 2019 - Oct 2020",
+    bullets: [
+      "Conducted supervised research investigating the antimicrobial properties of plant extracts.",
+      "Independently designed and executed follow-up experiments; analysed results using scientific methodology.",
+    ],
+  },
+  {
+    role: "Laboratory / Research Trainee",
+    org: "68 Nigeria Army Reference Hospital",
+    period: "Mar 2018 - Dec 2018",
+    bullets: [
+      "Assisted in bacteriology, parasitology, and tuberculosis diagnostics under a Senior Medical Laboratory Scientist.",
+      "Supported specimen handling, routine laboratory testing, and data recording under biosafety standards.",
+    ],
+  },
 ];
 
 export const education = [
   {
     degree: "B.Sc. Microbiology (Medical)",
     school: "Olabisi Onabanjo University, Nigeria",
-    period: "Completed 2015 - 2019",
+    period: "2015 - 2019 · COMPLETED",
     detail: "Focus: Medical Microbiology, Laboratory Diagnostics, Microbial Analysis, Research Methodology",
   },
   {
     degree: "PGD Biomedical Engineering",
     school: "University of Lagos, Nigeria",
-    period: "Completed Oct 2026 (certificate pending)",
+    period: "Oct 2026 · CERTIFICATE PENDING",
     detail: "Focus: Computational Biomedical Engineering, Biomedical Data Science, Machine Learning, Bioinformatics, Software Development",
   },
   {
     degree: "B.Sc. Computer Science (Software Engineering & AI)",
     school: "University of the People",
-    period: "Ongoing - Started 2026 (Expected 2028)",
+    period: "2026 - 2028 · IN PROGRESS (Expected 2028)",
     detail: "Focus: Software Engineering, Artificial Intelligence, Algorithms, Data Structures",
   },
 ];

@@ -47,7 +47,19 @@ export default async function ProjectPage(props: { params: Promise<{ slug: strin
             <p className="text-slate-300 leading-relaxed text-lg">{project.result}</p>
           </section>
 
-          {project.contribution && (
+                    {project.stack && (
+            <section className="bg-slate-900 border border-slate-800 p-6 rounded-2xl">
+              <h2 className="text-sm font-bold text-sky-500 uppercase tracking-wider mb-3">Technical Stack</h2>
+              <p className="text-slate-300 leading-relaxed">{project.stack}</p>
+            </section>
+          )}
+          {project.outcome && (
+            <section className="bg-slate-900 border border-slate-800 p-6 rounded-2xl">
+              <h2 className="text-sm font-bold text-sky-500 uppercase tracking-wider mb-3">Key Outcome</h2>
+              <p className="text-slate-300 leading-relaxed">{project.outcome}</p>
+            </section>
+          )}
+{project.contribution && (
             <section className="bg-slate-900 border border-slate-800 p-6 rounded-2xl">
               <h2 className="text-sm font-bold text-sky-500 uppercase tracking-wider mb-3">My Specific Contribution</h2>
               <p className="text-slate-300 leading-relaxed text-lg">{project.contribution}</p>
