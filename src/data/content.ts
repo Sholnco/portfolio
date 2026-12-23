@@ -223,8 +223,8 @@ export const education = [
   {
     degree: "PGD Biomedical Engineering",
     school: "University of Lagos, Nigeria",
-    period: "Oct 2026 · CERTIFICATE PENDING",
-    detail: "Focus: Computational Biomedical Engineering, Biomedical Data Science, Machine Learning, Bioinformatics, Software Development",
+    period: "Completed Oct 2026 · Result Pending",
+    detail: "Focus: Computational Biomedical Engineering, Biomedical Data Science, Machine Learning, Bioinformatics, Software Development. Coursework completed; awaiting official results and certificate.",
   },
   {
     degree: "B.Sc. Computer Science (Software Engineering & AI)",
