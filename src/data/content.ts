@@ -153,26 +153,19 @@ export const projects = [
 ];
 
 export const experience = [
+  
   {
-    role: "Research Intern - Pharmaceutical Microbiology & Biotechnology",
-    org: "University of Lagos College of Medicine",
-    period: "Oct 2026 - Present",
+    role: "Freelance Academic Researcher - Computational Drug Discovery, Bioinformatics & Computational Biology",
+    org: "Research Collaboration with Dr. Ashok Aspatwar, Faculty of Medicine and Health Technology, Tampere University, Finland (Remote)",
+    period: "Dec 2026 - Present",
     bullets: [
-      "Conduct laboratory-based research in pharmaceutical microbiology and biotechnology, including microbiological investigations and experimental work.",
-      "Support experimental documentation, data recording, and analysis; maintain records under established safety and quality procedures.",
+      "Undertaking independent academic research tasks and small projects in computational drug discovery, bioinformatics and computational biology.",
+      "Applying practical computational expertise to investigate assigned scientific research questions.",
+      "Contributing to academic research activities through independent project execution and scientific problem-solving.",
+      "Developing scientific and computational research expertise while contributing to research projects and their academic objectives.",
     ],
   },
-  {
-    role: "IT Systems Manager (Part-time)",
-    org: "Ayotayo Schools, Lagos",
-    period: "Jan 2026 - Present",
-    bullets: [
-      "Designed and deployed the school's CBT and school management web platform (1000+ active users, WAEC/JAMB-aligned grading, auto-grading, report cards, class promotion).",
-      "Managed backend database operations, user profiles, exam records, and data security protocols.",
-      "Directed hardware provisioning and secure LAN networking for examination laptops, ensuring 99.9% uptime.",
-    ],
-  },
-  {
+{
     role: "Research Intern - Genomics & Bioinformatics",
     org: "Genomac Institute Inc. - Remote",
     period: "May 2025 - Aug 2025",
