@@ -23,6 +23,7 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Matthew Olushola Oke" }],
   openGraph: {
+    images: [{ url: "/images/profile-banner.png", width: 1200, height: 630, alt: "Matthew Olushola Oke - Biomedical Scientist & Engineer" }],
     title: "Matthew Olushola Oke | Biomedical Scientist & Engineer",
     description:
       "Biomedical Science, AI, Bioinformatics and Software Engineering portfolio.",

@@ -8,7 +8,14 @@ export default function AboutPage() {
           &larr; Back to Home
         </Link>
 
-        <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-10">About Me</h1>
+                <div className="mb-10 overflow-hidden rounded-2xl border border-white/10 bg-[#0d1422]">
+          <img
+            src="/images/profile-banner.png"
+            alt="Matthew Olushola Oke - Computational Biomedical Science Banner"
+            className="w-full h-auto object-cover"
+          />
+        </div>
+<h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-10">About Me</h1>
 
         <div className="space-y-10 text-slate-300 leading-relaxed text-base sm:text-lg text-justify">
 
