@@ -73,13 +73,17 @@ export default function Home() {
               Hello, I am
             </p>
 
-            <h1 className="text-4xl font-bold leading-[1.1] tracking-tight text-white sm:text-5xl md:text-6xl">
-              Matthew Olushola <span className="block text-cyan-400">Oke.</span>
-            </h1>
-
-            <h2 className="mt-4 max-w-2xl text-lg font-semibold leading-snug text-slate-200 sm:text-xl">
-              {profile.title}
-            </h2>
+            <div className="text-center md:text-left">
+              <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold uppercase tracking-[0.08em] text-white leading-tight">
+                Matthew Olushola Oke
+              </h1>
+              <p className="mt-2 font-serif text-lg sm:text-xl md:text-2xl font-bold uppercase tracking-[0.06em] text-slate-100">
+                Biomedical Technology &amp; Research
+              </p>
+              <p className="mt-1.5 text-xs sm:text-sm md:text-base font-semibold text-slate-300 tracking-wide">
+                Biomedical &amp; Wet-Lab Research | Software &amp; AI/ML Engineering | Bioinformatics &amp; Computational Biology
+              </p>
+            </div>
 
             <div className="text-justify">
               <ReadMoreSummary text={fullSummary} />
@@ -105,7 +109,7 @@ export default function Home() {
             </div>
           </div>
 
-          {/* PROFESSIONAL POSITIONING CARD */}
+                    {/* PROFESSIONAL POSITIONING CARD */}
           <div className="rounded-2xl border border-white/10 bg-[#0d1422]/90 p-5 shadow-xl sm:p-6">
             <div className="flex items-center justify-between border-b border-white/10 pb-3">
               <span className="text-xs font-bold uppercase tracking-[0.2em] text-cyan-400">
@@ -114,29 +118,31 @@ export default function Home() {
               <span className="text-sm text-cyan-400">*</span>
             </div>
 
-            <div className="mt-4 space-y-3 text-sm">
+            <div className="mt-4 space-y-4 text-sm">
               <div>
-                <p className="text-[11px] uppercase tracking-wider text-slate-500">Primary Focus</p>
-                <p className="mt-0.5 font-semibold text-white">
-                  Biomedical Scientist & Engineer | Biotechnology, AI & Software Engineering
+                <p className="text-[11px] font-semibold uppercase tracking-wider text-cyan-400">Primary Focus</p>
+                <p className="mt-1 font-semibold leading-snug text-white text-sm sm:text-base">
+                  Biomedical Technology &amp; Research | Biomedical &amp; Wet-Lab Research | Software &amp; AI/ML Engineering
                 </p>
               </div>
 
               <div className="border-t border-white/5 pt-3">
-                <p className="text-[11px] uppercase tracking-wider text-slate-500">Specialisations</p>
-                <ul className="mt-2 space-y-1.5 text-xs text-slate-300">
-                  <li>• Biomedical Software Engineering</li>
-                  <li>• AI & Computer Vision</li>
-                  <li>• Bioinformatics & Computational Biology</li>
-                  <li>• Biomedical Engineering & Medical Devices</li>
-                  <li>• Biomedical Research & Biotechnology</li>
+                <p className="text-[11px] font-semibold uppercase tracking-wider text-cyan-400">Specialisations</p>
+                <ul className="mt-2 space-y-1.5 text-xs text-slate-300 leading-relaxed">
+                  <li>• Biomedical &amp; Wet-Lab Research</li>
+                  <li>• Biotechnology &amp; Biomedical Sciences</li>
+                  <li>• Biomedical Engineering &amp; Medical Technology</li>
+                  <li>• Software Engineering &amp; Biomedical Software Systems</li>
+                  <li>• Artificial Intelligence, Machine Learning &amp; Computer Vision</li>
+                  <li>• Bioinformatics &amp; Computational Biology</li>
+                  <li>• Data Science &amp; Scientific Analytics</li>
                 </ul>
               </div>
 
               <div className="border-t border-white/5 pt-3">
-                <p className="text-[11px] uppercase tracking-wider text-slate-500">Additional Capability</p>
-                <p className="mt-0.5 text-xs text-slate-300">
-                  Digital Education & STEM Training
+                <p className="text-[11px] font-semibold uppercase tracking-wider text-cyan-400">Additional Capability</p>
+                <p className="mt-1 text-xs text-slate-300 leading-relaxed">
+                  Digital Education, STEM Training &amp; Technical Mentorship
                 </p>
               </div>
             </div>

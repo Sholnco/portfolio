@@ -10,7 +10,7 @@ export default function ReadMoreSummary({ text }: { text: string }) {
   const shown = expanded ? paragraphs : preview;
 
   return (
-    <div className="mt-6 max-w-2xl text-slate-300 leading-relaxed">
+    <div className="mt-6 max-w-2xl text-slate-300 leading-relaxed text-justify">
       {shown.map((para, i) => (
         <p key={i} className="mb-3 text-base leading-8 text-justify">
           {para}
