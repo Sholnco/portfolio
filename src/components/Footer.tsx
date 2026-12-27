@@ -17,6 +17,7 @@ export default function Footer() {
           <a href="/motech-connect" className="text-cyan-400 hover:text-cyan-300">MoTech Connect</a>
           <a href="/gallery" className="text-cyan-400 hover:text-cyan-300">Gallery</a>
           <a href="/equipment" className="text-cyan-400 hover:text-cyan-300">Equipment</a>
+          <a href="/certificates" className="text-cyan-400 hover:text-cyan-300">Certifications</a>
         </div>
 
         <p className="mt-8 text-[11px] text-slate-600 sm:mt-10 sm:text-xs">
