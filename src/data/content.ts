@@ -154,7 +154,7 @@ export const projects = [
   },
 ];
 
-export const experience = [
+export const researchExperience = [
   {
     role: "Independent Biomedical Researcher - Pharmaceutical Microbiology & Biotechnology",
     org: "University of Lagos College of Medicine | Pharmaceutical Microbiology and Biotechnology Research Environment",
@@ -168,26 +168,45 @@ export const experience = [
       "Research Direction: Developing original experimental datasets and scientific evidence for BCCAS and subsequent independent research projects, with the intention of producing peer-reviewed scientific publications.",
     ],
   },
-{
+  {
     role: "Independent Academic Researcher - Computational Drug Discovery, Bioinformatics & Computational Biology",
     org: "Independent research collaboration with Dr. Ashok Aspatwar, Faculty of Medicine and Health Technology, Tampere University, Finland (Remote)",
     period: "Dec 2026 - Present",
     bullets: [
-      "Undertaking independent academic research tasks and small projects in computational drug discovery, bioinformatics and computational biology.",
-      "Applying practical computational expertise to investigate assigned scientific research questions.",
-      "Contributing to academic research activities through independent project execution and scientific problem-solving.",
-      "Developing scientific and computational research expertise while contributing to research projects and their academic objectives.",
+      "Conduct independent computational research activities in drug discovery, bioinformatics and computational biology, investigating assigned scientific questions through appropriate computational methods.",
+      "Contribute to research projects through scientific literature analysis, computational investigation, data interpretation and research documentation.",
     ],
   },
-{
+  {
     role: "Research Intern - Genomics & Bioinformatics",
     org: "Genomac Institute Inc. - Remote",
     period: "May 2025 - Aug 2025",
     bullets: [
       "Conducted comparative and viral genomics projects using computational tools and biological datasets; performed DNA/RNA sequence analysis.",
-      "Strengthened scientific writing through project reports and manuscript preparation.",
+      "Strengthened scientific writing and presentation through project reports and manuscript preparation.",
     ],
   },
+  {
+    role: "Undergraduate Research Student - Antimicrobial Research",
+    org: "Olabisi Onabanjo University",
+    period: "Sep 2019 - Oct 2020",
+    bullets: [
+      "Conducted supervised research investigating the antimicrobial properties of plant extracts.",
+      "Independently designed and executed follow-up experiments; analysed results using scientific methodology.",
+    ],
+  },
+  {
+    role: "Laboratory & Research Trainee",
+    org: "68 Nigeria Army Reference Hospital",
+    period: "Mar 2018 - Dec 2018",
+    bullets: [
+      "Assisted in bacteriology, parasitology, and tuberculosis diagnostics under a Senior Medical Laboratory Scientist.",
+      "Supported specimen handling, routine laboratory testing, and data recording under biosafety standards.",
+    ],
+  },
+];
+
+export const professionalExperience = [
   {
     role: "Laboratory Assistant",
     org: "Francel Medical Laboratory, Lagos",
@@ -202,29 +221,15 @@ export const experience = [
     org: "NYSC - WHO-supported community health initiatives",
     period: "May 2021 - Apr 2022",
     bullets: [
-      "Monitored WHO health initiatives and community outreach programmes, tracking progress against project goals.",
+      "Monitored WHO-supported community health initiatives and outreach programmes, tracking progress against project goals.",
       "Coordinated corps members and facilitated communication between NYSC, community leaders, and project teams.",
     ],
   },
+];
 
-  {
-    role: "Undergraduate Research Student - Antimicrobial Research",
-    org: "Olabisi Onabanjo University",
-    period: "Sep 2019 - Oct 2020",
-    bullets: [
-      "Conducted supervised research investigating the antimicrobial properties of plant extracts.",
-      "Independently designed and executed follow-up experiments; analysed results using scientific methodology.",
-    ],
-  },
-  {
-    role: "Laboratory / Research Trainee",
-    org: "68 Nigeria Army Reference Hospital",
-    period: "Mar 2018 - Dec 2018",
-    bullets: [
-      "Assisted in bacteriology, parasitology, and tuberculosis diagnostics under a Senior Medical Laboratory Scientist.",
-      "Supported specimen handling, routine laboratory testing, and data recording under biosafety standards.",
-    ],
-  },
+export const experience = [
+  ...researchExperience,
+  ...professionalExperience,
 ];
 
 export const education = [

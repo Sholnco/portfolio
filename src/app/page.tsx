@@ -267,31 +267,58 @@ export default function Home() {
         </div>
       </section>
 
-      {/* EXPERIENCE */}
+            {/* EXPERIENCE */}
       <section id="experience" className="border-y border-white/10 bg-white/[0.02]">
         <div className="mx-auto max-w-7xl scroll-mt-20 px-4 py-14 sm:px-6 sm:py-20">
           <div className="mb-10">
             <p className="text-xs font-bold uppercase tracking-[0.2em] text-cyan-400 sm:text-sm">03 / Career</p>
-            <h2 className="mt-2 text-2xl font-bold text-white sm:text-3xl md:text-4xl">Professional Experience</h2>
+            <h2 className="mt-2 text-2xl font-bold text-white sm:text-3xl md:text-4xl">Experience</h2>
           </div>
 
-          <div className="max-w-4xl space-y-8 border-l border-white/10 pl-6 md:pl-10">
-            {experience.map((item, index) => (
-              <article key={item.role + "-" + index} className="relative">
-                <span className="absolute -left-[30px] top-2 h-3 w-3 rounded-full border-2 border-cyan-400 bg-[#080d18]" />
-                <p className="text-xs font-bold uppercase tracking-widest text-cyan-400">{item.period}</p>
-                <h3 className="mt-2 text-xl font-bold text-white">{item.role}</h3>
-                <p className="mt-0.5 text-sm font-medium text-slate-400">{item.org}</p>
-                <ul className="mt-4 space-y-2 text-sm leading-7 text-slate-400">
-                  {item.bullets.map((bullet, i) => (
-                    <li key={i} className="flex gap-3">
-                      <span className="text-cyan-400">-</span>
-                      <span>{bullet}</span>
-                    </li>
-                  ))}
-                </ul>
-              </article>
-            ))}
+          {/* RESEARCH EXPERIENCE */}
+          <div className="mb-16">
+            <h3 className="mb-8 text-lg font-bold text-cyan-400 uppercase tracking-wider">Research Experience</h3>
+            <div className="max-w-4xl space-y-8 border-l border-white/10 pl-6 md:pl-10">
+              {researchExperience.map((item, index) => (
+                <article key={item.role + "-" + index} className="relative">
+                  <span className="absolute -left-[30px] top-2 h-3 w-3 rounded-full border-2 border-cyan-400 bg-[#080d18]" />
+                  <p className="text-xs font-bold uppercase tracking-widest text-cyan-400">{item.period}</p>
+                  <h4 className="mt-2 text-xl font-bold text-white">{item.role}</h4>
+                  <p className="mt-0.5 text-sm font-medium text-slate-400">{item.org}</p>
+                  <ul className="mt-4 space-y-2 text-sm leading-7 text-slate-400">
+                    {item.bullets.map((bullet, i) => (
+                      <li key={i} className="flex gap-3">
+                        <span className="text-cyan-400">-</span>
+                        <span>{bullet}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </article>
+              ))}
+            </div>
+          </div>
+
+          {/* PROFESSIONAL EXPERIENCE */}
+          <div>
+            <h3 className="mb-8 text-lg font-bold text-cyan-400 uppercase tracking-wider">Professional Experience</h3>
+            <div className="max-w-4xl space-y-8 border-l border-white/10 pl-6 md:pl-10">
+              {professionalExperience.map((item, index) => (
+                <article key={item.role + "-" + index} className="relative">
+                  <span className="absolute -left-[30px] top-2 h-3 w-3 rounded-full border-2 border-cyan-400 bg-[#080d18]" />
+                  <p className="text-xs font-bold uppercase tracking-widest text-cyan-400">{item.period}</p>
+                  <h4 className="mt-2 text-xl font-bold text-white">{item.role}</h4>
+                  <p className="mt-0.5 text-sm font-medium text-slate-400">{item.org}</p>
+                  <ul className="mt-4 space-y-2 text-sm leading-7 text-slate-400">
+                    {item.bullets.map((bullet, i) => (
+                      <li key={i} className="flex gap-3">
+                        <span className="text-cyan-400">-</span>
+                        <span>{bullet}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </article>
+              ))}
+            </div>
           </div>
         </div>
       </section>
