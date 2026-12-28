@@ -15,13 +15,10 @@ import ReadMoreSummary from "@/components/ReadMoreSummary";
 
 const sections = [
   { label: "About", href: "#about" },
-  { label: "Projects", href: "#projects" },
   { label: "Research", href: "#research" },
   { label: "Experience", href: "#experience" },
-  { label: "Proposal", href: "/research-proposal" },
-  { label: "Certifications", href: "/certificates" },
-  { label: "Gallery", href: "/gallery" },
-  { label: "Equipment", href: "/equipment" },
+  { label: "Projects", href: "#projects" },
+  { label: "Credentials", href: "/certificates" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -155,7 +152,7 @@ export default function Home() {
           {[
             ["42+", "GitHub Repositories"],
             ["01", "Research Publication"],
-            ["12", "Certifications"],
+            ["12", "Total Certificates"],
             ["03", "Academic Qualifications"],
           ].map(([number, label]) => (
             <div key={label} className="text-center">
@@ -355,7 +352,7 @@ export default function Home() {
           </div>
 
           <div className="mt-6 rounded-2xl border border-white/10 bg-[#0d1422] p-6 md:p-8">
-            <h3 className="text-lg font-bold text-white">Certifications & Training</h3>
+            <h3 className="text-lg font-bold text-white">Selected Certifications &amp; Professional Training</h3>
             <div className="mt-4 grid gap-3 sm:grid-cols-2">
               {certifications.map((cert) => (
                 <div key={cert} className="flex gap-3 text-sm text-slate-400">

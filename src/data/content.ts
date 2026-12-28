@@ -88,7 +88,7 @@ export const projects = [
     stack: "Python, OpenCV, scikit-learn, image processing, desktop/mobile UI",
     outcome: "Automated microbial colony detection and counting; calibration & QC validated",
     title: "Biological Colony Chamber Analysis System (BCCAS v7)",
-    shortDescription: "Desktop and mobile-compatible computer-vision system for automated microbial colony detection, counting, and laboratory workflow management (v7).",
+    shortDescription: "An AI-driven dual-device biomedical software platform integrating computer vision, microbial colony detection and quantification, morphological characterisation, growth monitoring, research support and intelligent laboratory data management.",
     tags: ["Python", "OpenCV", "Machine Learning", "Computer Vision", "Desktop/Mobile"],
     problem: "Manual microbial colony counting is slow, subjective, and error-prone. Laboratories need a consistent, auditable, automated method for quantifying colonies from plate images.",
     approach: "Developed BCCAS v7 with a modular Python architecture: image pre-processing, adaptive thresholding, colony segmentation, circle/contour detection, ML-assisted refinement, plate calibration, QC checks, statistical reporting, and a desktop/mobile-compatible interface for lab workflows.",
@@ -165,8 +165,8 @@ export const experience = [
     ],
   },
 {
-    role: "Freelance Academic Researcher - Computational Drug Discovery, Bioinformatics & Computational Biology",
-    org: "Research Collaboration with Dr. Ashok Aspatwar, Faculty of Medicine and Health Technology, Tampere University, Finland (Remote)",
+    role: "Independent Academic Researcher - Computational Drug Discovery, Bioinformatics & Computational Biology",
+    org: "Independent research collaboration with Dr. Ashok Aspatwar, Faculty of Medicine and Health Technology, Tampere University, Finland (Remote)",
     period: "Dec 2026 - Present",
     bullets: [
       "Undertaking independent academic research tasks and small projects in computational drug discovery, bioinformatics and computational biology.",
@@ -195,7 +195,7 @@ export const experience = [
   },
   {
     role: "Corps Liaison Officer & Volunteer Field Monitor",
-    org: "NYSC & WHO",
+    org: "NYSC - WHO-supported community health initiatives",
     period: "May 2021 - Apr 2022",
     bullets: [
       "Monitored WHO health initiatives and community outreach programmes, tracking progress against project goals.",
@@ -233,8 +233,8 @@ export const education = [
   {
     degree: "PGD Biomedical Engineering",
     school: "University of Lagos, Nigeria",
-    period: "Completed Oct 2026 · Result Pending",
-    detail: "Focus: Computational Biomedical Engineering, Biomedical Data Science, Machine Learning, Bioinformatics, Software Development. Coursework completed; awaiting official results and certificate.",
+    period: "Academic Requirements Completed – Oct 2026",
+    detail: "Focus: Computational Biomedical Engineering, Biomedical Data Science, Machine Learning, Bioinformatics, Software Development. Official result and certificate pending.",
   },
   {
     degree: "B.Sc. Computer Science (Software Engineering & AI)",
@@ -247,7 +247,7 @@ export const education = [
 export const publication = {
   citation: "Ekpunobi, F. N., Okoye, S. C., Oghonyon, E. I., Chukwunwejim, C. R., Ochieng, M. A., Idowu, O. T., Usen-Obong, S., Olushola, M. O., & Agu, K. C. (2025). Computational evaluation of indole alkaloids from Rauwolfia vomitoria as potential anticancer agents: Molecular docking and ADME profiling. Journal of Advances in Medical and Pharmaceutical Sciences, 27(10), 62-81.",
   doi: "https://doi.org/10.9734/jamps/2025/v27i10823",
-  contribution: "Co-authored (8th of 9 authors): molecular docking preparation, ligand curation, and ADME profiling analysis.",
+  contribution: "Co-author (8th author): molecular docking preparation, ligand curation and ADME profiling.",
 };
 
 export const researchInterests = [
@@ -304,4 +304,4 @@ export const equipment = [
   { name: "FA2004A Analytical Balance", image: "/images/equipment/analytical-balance-fa2004a.jpg", function: "High-precision weighing (0.0001 g) of reagents and biological samples with glass draft shield.", skills: "Calibration, tare/zeroing, precise weighing, and contamination-free handling." },
 ];
 
-export const fullSummary = "Biomedical Technology and Research Professional working at the intersection of biomedical sciences, microbiology, biotechnology, biomedical engineering, software engineering, and artificial intelligence. Combines scientific knowledge and hands-on laboratory research experience with engineering principles, programming, data analytics, computational methods, and AI technologies to investigate biological problems and develop innovative solutions to biomedical and healthcare challenges.\n\nProfessional competencies and areas of developing expertise span:\n\n- Biomedical & Wet-Lab Research: Microbiology, pharmaceutical microbiology, microbial investigations, laboratory analysis, and experimental research.\n- Biotechnology & Biological Research: Microbial biotechnology, biological systems, and applied biomedical research.\n- Biomedical Engineering: Biomedical instrumentation, medical technologies, biomedical systems, and engineering innovation.\n- Software & AI/ML Engineering: Software architecture, Python programming, application development, artificial intelligence, machine learning, computer vision, and intelligent systems.\n- Bioinformatics & Computational Biology: Biological data analysis, genomics, computational methods, and the integration of biological and computational research.\n- Data Science & Analytics: Data processing, statistical analysis, modelling, visualisation, and research-driven insights.\n\nMy professional objective is to integrate experimental biomedical science, laboratory research, engineering, and computational intelligence to advance scientific discovery, develop intelligent biomedical technologies, and deliver practical solutions to biological, medical, and healthcare challenges.";
+export const fullSummary = "Biomedical Technology and Research Professional working at the intersection of biomedical sciences, microbiology, biotechnology, biomedical engineering, software engineering, and artificial intelligence. Combines scientific knowledge and hands-on laboratory research experience with engineering principles, programming, data analytics, computational methods, and AI technologies to investigate biological problems and develop innovative solutions to biomedical and healthcare challenges.\n\n\n\n- Biomedical & Wet-Lab Research: Microbiology, pharmaceutical microbiology, microbial investigations, laboratory analysis, and experimental research.\n- Biotechnology & Biological Research: Microbial biotechnology, biological systems, and applied biomedical research.\n- Biomedical Engineering: Biomedical instrumentation, medical technologies, biomedical systems, and engineering innovation.\n- Software & AI/ML Engineering: Software architecture, Python programming, application development, artificial intelligence, machine learning, computer vision, and intelligent systems.\n- Bioinformatics & Computational Biology: Biological data analysis, genomics, computational methods, and the integration of biological and computational research.\n- Data Science & Analytics: Data processing, statistical analysis, modelling, visualisation, and research-driven insights.\n\nMy professional objective is to integrate experimental biomedical science, laboratory research, engineering, and computational intelligence to advance scientific discovery, develop intelligent biomedical technologies, and deliver practical solutions to biological, medical, and healthcare challenges.";
