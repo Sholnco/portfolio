@@ -1,7 +1,7 @@
 export const profile = {
   name: "Matthew Olushola Oke",
   title: "Biomedical Scientist & Engineer | Biotechnology, AI & Software Engineering",
-  subtitle: "Biomedical AI · Bioinformatics · Software Engineering",
+  subtitle: "BIOMEDICAL RESEARCH | SOFTWARE & AI | COMPUTATIONAL BIOLOGY",
   location: "Lagos, Nigeria",
   email: "matthewolushola@gmail.com",
   phone: "+234 813 055 8720",
@@ -47,7 +47,7 @@ export const skills = [
   },
   {
     category: "AI & Data Science",
-    items: ["Machine Learning", "Computer Vision", "OpenCV", "Predictive Analytics", "Statistical Data Analysis", "Pandas", "NumPy", "scikit-learn", "Data Visualization"],
+    items: ["Biomedical image annotation", "Image segmentation & mask annotation", "Dataset curation", "Annotation QC", "Machine Learning", "Computer Vision", "OpenCV", "Predictive Analytics", "Statistical Data Analysis", "Pandas", "NumPy", "scikit-learn", "Data Visualization"],
     level: "Proficient",
   },
   {
@@ -113,7 +113,7 @@ export const projects = [
   },
   {
     slug: "biomedical-incubator",
-    title: "Biomedical Incubator Design Project",
+    title: "Biomedical Incubator Prototype (Working Design)",
     shortDescription: "Low-cost working biomedical incubator prototype with temperature stabilization, forced-air distribution, and independent environmental monitoring.",
     tags: ["Biomedical Engineering", "Electrical Work", "Hardware", "Instrumentation"],
     problem: "Standard laboratory incubators are expensive and often out of reach for low-resource laboratories.",
@@ -126,7 +126,7 @@ export const projects = [
   },
   {
     slug: "psychosis-device",
-    title: "Offline-First Support Device for Psychosis Management",
+    title: "ESP32-S3 Supportive Monitoring & Reminder Prototype",
     shortDescription: "ESP32-S3 device delivering medication reminders, symptom check-ins, and a deterministic rule-based assistant.",
     tags: ["ESP32-S3", "Embedded C", "Healthcare Tech", "Safety"],
     problem: "Patients managing psychosis need reliable support between visits without internet dependence.",
@@ -154,7 +154,17 @@ export const projects = [
 
 export const experience = [
   
+  
   {
+    role: "Research Intern - Pharmaceutical Microbiology & Biotechnology",
+    org: "University of Lagos College of Medicine",
+    period: "Oct 2026 - Present",
+    bullets: [
+      "Conduct laboratory-based research in pharmaceutical microbiology and biotechnology, including microbiological investigations and experimental work.",
+      "Support experimental documentation, data recording, and analysis; maintain records under established safety and quality procedures.",
+    ],
+  },
+{
     role: "Freelance Academic Researcher - Computational Drug Discovery, Bioinformatics & Computational Biology",
     org: "Research Collaboration with Dr. Ashok Aspatwar, Faculty of Medicine and Health Technology, Tampere University, Finland (Remote)",
     period: "Dec 2026 - Present",
@@ -258,8 +268,8 @@ export const certifications = [
   "Software Development - NITDA / 3MTT (2025)",
   "Data Science & Machine Learning - Data Science Nigeria (2025)",
   "Research Internship, Bioinformatics - Genomac Institute (2025)",
-  "Bioinformatics Training - Helix Biogen Institute & ASM (2024)",
-  "ISGlobal Barcelona Summer & Spring Programs (2024)",
+  "Bioinformatics Training - Helix Biogen Institute & ASM (2022)",
+  "ISGlobal Global Health Programmes (2023)",
   "Viral Genomics Mini Project - Genomac Institute (2025)",
   "Comparative Genomics Workshop - Genomac Institute (2025)",
   "Research Writing in Bioinformatics - Genomac Institute (2025)",

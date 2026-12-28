@@ -67,7 +67,7 @@ export default function Home() {
           <div>
             <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-cyan-400/20 bg-cyan-400/5 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-cyan-300">
               <span className="h-2 w-2 rounded-full bg-cyan-400" />
-              Biomedical Science / Engineering / AI
+              BIOMEDICAL RESEARCH | SOFTWARE & AI | COMPUTATIONAL BIOLOGY
             </div>
 
             <p className="mb-2 text-xs font-medium uppercase tracking-[0.2em] text-slate-500">
@@ -157,7 +157,7 @@ export default function Home() {
           {[
             ["42+", "GitHub Repositories"],
             ["01", "Research Publication"],
-            ["09", "Certifications"],
+            ["12", "Certifications"],
             ["03", "Academic Qualifications"],
           ].map(([number, label]) => (
             <div key={label} className="text-center">
@@ -177,50 +177,20 @@ export default function Home() {
           Six Areas of Expertise
         </h2>
 
-        <div className="mt-8 grid gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
+                <div className="mt-8 grid gap-5 md:grid-cols-3">
           {[
-            ["01", "Microbiology & Wet-Lab Research", "Laboratory investigations, bacteriology, parasitology, biosafety, and experimental research."],
-            ["02", "Biomedical Engineering", "Medical devices, instrumentation, prototyping, and biomedical technology."],
-            ["03", "Data Science", "Statistical analysis, data analytics, visualization, and scientific interpretation."],
-            ["04", "Bioinformatics", "Genomics, sequence analysis, and computational biology."],
-            ["05", "Artificial Intelligence & Machine Learning", "Predictive modelling, computer vision, and intelligent biomedical applications."],
-            ["06", "Software Engineering", "Programming, application development, automation, production systems, and scientific software."],
+            ["01", "Biomedical & Wet-Lab Research", "Medical Microbiology · Pharmaceutical Microbiology · Biotechnology · Laboratory Research · Antimicrobial Testing"],
+            ["02", "Software & AI/ML Engineering", "Software Engineering · Biomedical Software · Python · Artificial Intelligence · Machine Learning · Computer Vision"],
+            ["03", "Bioinformatics & Computational Biology", "Genomics · Comparative Genomics · Viral Genomics · Sequence Analysis · Computational Biological Research"],
           ].map(([num, title, desc]) => (
             <div key={num} className="rounded-xl border border-white/10 bg-[#0d1422] p-5">
               <span className="text-xs font-bold text-cyan-400">{num}</span>
               <h3 className="mt-2 font-bold text-white">{title}</h3>
-              <p className="mt-1.5 text-sm leading-6 text-slate-400">{desc}</p>
+              <p className="mt-2 text-sm leading-6 text-slate-400">{desc}</p>
             </div>
           ))}
         </div>
-      </section>
-
-      {/* ABOUT */}
-      <section id="about" className="border-y border-white/10 bg-white/[0.02]">
-        <div className="mx-auto max-w-7xl scroll-mt-20 px-4 py-14 sm:px-6 sm:py-20">
-          <div className="grid gap-8 md:grid-cols-[0.7fr_1.3fr] md:gap-12">
-            <div>
-              <p className="text-xs font-bold uppercase tracking-[0.2em] text-cyan-400 sm:text-sm">01 / About Me</p>
-              <h2 className="mt-3 text-2xl font-bold leading-tight text-white sm:text-3xl md:text-4xl">
-                Where science meets technology.
-              </h2>
-            </div>
-            <div className="space-y-4 text-sm leading-7 text-slate-400 sm:space-y-5 sm:text-base sm:leading-8 text-justify">
-              <p>
-                My professional journey is rooted in medical microbiology, where laboratory research introduced me to the challenges of biological investigation, diagnostics and scientific analysis.
-              </p>
-              <p>
-                This foundation led me into computational biomedical engineering, bioinformatics, machine learning and software development. I am particularly interested in applying computational methods to biological datasets and developing intelligent tools that support biomedical research.
-              </p>
-              <p>
-                My work combines scientific understanding with practical engineering, from computer vision systems for microbial colony analysis to biomedical hardware prototypes and mathematical modelling.
-              </p>
-              <Link href="/about" className="inline-block font-semibold text-cyan-400 hover:text-cyan-300">
-                Discover My Background &rarr;
-              </Link>
-            </div>
-          </div>
-        </div>
+      </div>
       </section>
 
       {/* PROJECTS */}

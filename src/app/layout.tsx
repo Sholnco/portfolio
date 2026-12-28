@@ -7,7 +7,7 @@ const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://matthewolushola.vercel.app"),
-  title: "Matthew Olushola Oke | Biomedical Scientist & Engineer",
+  title: "Matthew Olushola Oke | Biomedical Technology & Research",
   description:
     "Biomedical Scientist and Engineer specializing in Biotechnology, Biomedical AI, Bioinformatics, Data Science, and Software Engineering. B.Sc. Microbiology, PGD Biomedical Engineering, B.Sc. Computer Science (in progress).",
   keywords: [
@@ -25,18 +25,18 @@ export const metadata: Metadata = {
   authors: [{ name: "Matthew Olushola Oke" }],
   openGraph: {
     images: [{ url: "/images/profile-banner.png", width: 1200, height: 630, alt: "Matthew Olushola Oke - Biomedical Scientist & Engineer" }],
-    title: "Matthew Olushola Oke | Biomedical Scientist & Engineer",
+    title: "Matthew Olushola Oke | Biomedical Technology & Research",
     description:
-      "Biomedical Science, AI, Bioinformatics and Software Engineering portfolio.",
+      "Biomedical Technology & Research portfolio: wet-lab research, software & AI/ML engineering, bioinformatics & computational biology.",
     url: "https://matthewolushola.vercel.app",
     siteName: "Matthew Olushola Oke Portfolio",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Matthew Olushola Oke | Biomedical Scientist & Engineer",
+    title: "Matthew Olushola Oke | Biomedical Technology & Research",
     description:
-      "Biomedical Science, AI, Bioinformatics and Software Engineering portfolio.",
+      "Biomedical Technology & Research portfolio: wet-lab research, software & AI/ML engineering, bioinformatics & computational biology.",
   },
 };
 

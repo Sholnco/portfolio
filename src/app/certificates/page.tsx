@@ -31,15 +31,6 @@ export default function CertificatesPage() {
       subtitle: "Genomics, virology, sequence analysis, and computational research training",
       items: [
         {
-          title: "Research Internship in Genomics & Bioinformatics (Participation)",
-          issuer: "Genomac Institute Inc.",
-          year: "2025",
-          credential: "Certificate of Participation",
-          verify: "",
-          file: "/certificates/bioinformatics1.png",
-          type: "Image",
-        },
-        {
           title: "Research Internship in Genomics & Bioinformatics (Completion)",
           issuer: "Genomac Institute Inc.",
           year: "2025",
