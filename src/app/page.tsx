@@ -149,7 +149,7 @@ export default function Home() {
             {/* STATS STRIP */}
       <section className="border-b border-white/10 bg-white/[0.02]">
         <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-10">
-          <div className="grid grid-cols-2 gap-x-4 gap-y-6 sm:grid-cols-3 md:grid-cols-6 md:gap-4">
+          <div className="grid grid-cols-2 gap-x-4 gap-y-6 sm:grid-cols-3 md:grid-cols-3 md:gap-4">
             {[
               ["42+", "GitHub Repositories"],
               ["01", "Research Publication"],
