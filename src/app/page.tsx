@@ -4,6 +4,8 @@ import {
   skills,
   projects,
   experience,
+  researchExperience,
+  professionalExperience,
   education,
   publication,
   researchInterests,
