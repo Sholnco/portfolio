@@ -69,21 +69,6 @@ export const skills = [
 
 export const projects = [
   {
-    slug: "ayotayo-cbt-platform",
-    stack: "Next.js, API routes, database-backed records, Vercel",
-    outcome: "1000+ active users, 99.9% exam uptime, automated report cards and CBT grading",
-    title: "Ayotayo Schools CBT & School Management Platform",
-    shortDescription: "Live full-stack school portal for computer-based testing, automated WAEC/JAMB-aligned report cards, student promotion, and class management (1000+ active users).",
-    tags: ["Web App", "Full-Stack", "API", "Database", "EdTech", "Vercel"],
-    problem: "Ayotayo Schools needed a secure, reliable platform to run CBT exams for 1000+ students, automate report cards, and manage classes without manual grading bottlenecks.",
-    approach: "Built a full-stack web platform with secure CBT delivery, real-time monitoring, auto-grading, instant results, automated report cards, role-based management, bulk promotion, and WAEC/JAMB-aligned grading. Deployed on Vercel with database-backed record storage.",
-    result: "Live production system serving 1000+ active users with 99.9% exam uptime, replacing manual grading with automated, auditable workflows.",
-    contribution: "Architected and deployed the platform end-to-end: frontend/UI, backend APIs, database operations, exam security, auto-grading logic, report card generation, and production deployment.",
-    improvement: "Add offline exam mode for unstable networks, audit logs, SMS/email parent notifications, and AI question-bank analytics.",
-    github: "https://github.com/Sholnco",
-    link: "https://ayotayoschoolscbt.vercel.app/",
-  },
-  {
     slug: "bccas",
     stack: "Python, OpenCV, scikit-learn, image processing, desktop/mobile UI",
     outcome: "Automated microbial colony detection and counting; calibration & QC validated",
@@ -150,6 +135,23 @@ export const projects = [
     github: "https://github.com/Sholnco",
     link: "",
   },
+
+
+  {
+    slug: "ayotayo-cbt-platform",
+    stack: "Next.js, API routes, database-backed records, Vercel",
+    outcome: "1000+ active users, 99.9% exam uptime, automated report cards and CBT grading",
+    title: "Ayotayo Schools CBT & School Management Platform",
+    shortDescription: "Live full-stack school portal for computer-based testing, automated WAEC/JAMB-aligned report cards, student promotion, and class management (1000+ active users).",
+    tags: ["Web App", "Full-Stack", "API", "Database", "EdTech", "Vercel"],
+    problem: "Ayotayo Schools needed a secure, reliable platform to run CBT exams for 1000+ students, automate report cards, and manage classes without manual grading bottlenecks.",
+    approach: "Built a full-stack web platform with secure CBT delivery, real-time monitoring, auto-grading, instant results, automated report cards, role-based management, bulk promotion, and WAEC/JAMB-aligned grading. Deployed on Vercel with database-backed record storage.",
+    result: "Live production system serving 1000+ active users with 99.9% exam uptime, replacing manual grading with automated, auditable workflows.",
+    contribution: "Architected and deployed the platform end-to-end: frontend/UI, backend APIs, database operations, exam security, auto-grading logic, report card generation, and production deployment.",
+    improvement: "Add offline exam mode for unstable networks, audit logs, SMS/email parent notifications, and AI question-bank analytics.",
+    github: "https://github.com/Sholnco",
+    link: "https://ayotayoschoolscbt.vercel.app/",
+  },
 ];
 
 export const experience = [
@@ -158,7 +160,7 @@ export const experience = [
   {
     role: "Research Intern - Pharmaceutical Microbiology & Biotechnology",
     org: "University of Lagos College of Medicine",
-    period: "Oct 2026 - Present",
+    period: "Apr 2026 - Present",
     bullets: [
       "Conduct laboratory-based research in pharmaceutical microbiology and biotechnology, including microbiological investigations and experimental work.",
       "Support experimental documentation, data recording, and analysis; maintain records under established safety and quality procedures.",
