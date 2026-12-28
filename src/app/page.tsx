@@ -146,20 +146,26 @@ export default function Home() {
         </div>
       </section>
 
-      {/* STATS */}
+            {/* STATS STRIP */}
       <section className="border-b border-white/10 bg-white/[0.02]">
-        <div className="mx-auto grid max-w-7xl grid-cols-2 gap-4 px-4 py-8 sm:px-6 md:grid-cols-4 md:gap-8">
-          {[
-            ["42+", "GitHub Repositories"],
-            ["01", "Research Publication"],
-            ["12", "Total Certificates"],
-            ["03", "Academic Qualifications"],
-          ].map(([number, label]) => (
-            <div key={label} className="text-center">
-              <p className="text-2xl font-bold tracking-tight text-white sm:text-3xl md:text-4xl">{number}</p>
-              <p className="mt-1 text-xs text-slate-500 sm:text-sm">{label}</p>
-            </div>
-          ))}
+        <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-10">
+          <div className="grid grid-cols-2 gap-x-4 gap-y-6 sm:grid-cols-3 md:grid-cols-6 md:gap-4">
+            {[
+              ["42+", "GitHub Repositories"],
+              ["01", "Research Publication"],
+              ["12", "Total Certificates"],
+              ["03", "Academic Programmes"],
+              ["04+", "Years Professional Experience"],
+              ["03+", "Years Research Experience"],
+            ].map(([number, label]) => (
+              <div key={label} className="text-left">
+                <p className="text-2xl font-extrabold tracking-tight text-white sm:text-3xl">{number}</p>
+                <p className="mt-1 text-[11px] sm:text-xs font-medium uppercase tracking-wider text-slate-400 leading-snug">
+                  {label}
+                </p>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 
