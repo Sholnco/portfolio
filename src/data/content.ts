@@ -155,15 +155,17 @@ export const projects = [
 ];
 
 export const experience = [
-  
-  
   {
-    role: "Research Intern - Pharmaceutical Microbiology & Biotechnology",
-    org: "University of Lagos College of Medicine",
+    role: "Independent Biomedical Researcher - Pharmaceutical Microbiology & Biotechnology",
+    org: "University of Lagos College of Medicine | Pharmaceutical Microbiology and Biotechnology Research Environment",
     period: "Apr 2026 - Present",
     bullets: [
-      "Conduct laboratory-based research in pharmaceutical microbiology and biotechnology, including microbiological investigations and experimental work.",
-      "Support experimental documentation, data recording, and analysis; maintain records under established safety and quality procedures.",
+      "Independent Microbiological Investigations: Conduct experimental research involving more than 10 microorganisms incorporated into ongoing BCCAS research.",
+      "Culture Media Preparation: Prepare agar culture media and pour culture plates for microbial cultivation and experimental investigations.",
+      "Microbial Cultivation and Monitoring: Perform microbial inoculation and cultivation, monitor colony development and document observable growth characteristics.",
+      "Biological Image Acquisition: Capture microbial plate images at different growth stages to generate experimental datasets for automated colony detection, counting, morphological characterisation and growth monitoring.",
+      "Experimental Data Management: Record observations, organise laboratory-generated data and maintain research documentation to support reproducibility and computational analysis.",
+      "Research Direction: Developing original experimental datasets and scientific evidence for BCCAS and subsequent independent research projects, with the intention of producing peer-reviewed scientific publications.",
     ],
   },
 {
