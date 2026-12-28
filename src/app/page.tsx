@@ -67,7 +67,7 @@ export default function Home() {
           <div>
             <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-cyan-400/20 bg-cyan-400/5 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-cyan-300">
               <span className="h-2 w-2 rounded-full bg-cyan-400" />
-              BIOMEDICAL RESEARCH | SOFTWARE & AI | COMPUTATIONAL BIOLOGY
+              BIOMEDICAL RESEARCH | SOFTWARE &amp; AI | COMPUTATIONAL BIOLOGY
             </div>
 
             <p className="mb-2 text-xs font-medium uppercase tracking-[0.2em] text-slate-500">
@@ -86,9 +86,7 @@ export default function Home() {
               </p>
             </div>
 
-            <div className="text-justify">
-              <ReadMoreSummary text={fullSummary} />
-            </div>
+            <ReadMoreSummary text={fullSummary} />
 
             <div className="mt-6 flex flex-wrap gap-3 sm:gap-4">
               <a href="#projects" className="rounded-lg bg-cyan-400 px-6 py-3 text-sm font-bold text-slate-950 transition hover:bg-cyan-300">
@@ -110,7 +108,7 @@ export default function Home() {
             </div>
           </div>
 
-                    {/* PROFESSIONAL POSITIONING CARD */}
+          {/* PROFESSIONAL POSITIONING CARD */}
           <div className="rounded-2xl border border-white/10 bg-[#0d1422]/90 p-5 shadow-xl sm:p-6">
             <div className="flex items-center justify-between border-b border-white/10 pb-3">
               <span className="text-xs font-bold uppercase tracking-[0.2em] text-cyan-400">
@@ -123,7 +121,7 @@ export default function Home() {
               <div>
                 <p className="text-[11px] font-semibold uppercase tracking-wider text-cyan-400">Primary Focus</p>
                 <p className="mt-1 font-semibold leading-snug text-white text-sm sm:text-base">
-                  Biomedical Technology &amp; Research | Biomedical &amp; Wet-Lab Research | Software &amp; AI/ML Engineering
+                  Biomedical Technology &amp; Research | Biomedical &amp; Wet-Lab Research | Software &amp; AI/ML Engineering | Bioinformatics &amp; Computational Biology
                 </p>
               </div>
 
@@ -168,16 +166,16 @@ export default function Home() {
         </div>
       </section>
 
-      {/* SIX AREAS OF EXPERTISE */}
+      {/* THREE PRIMARY PILLARS */}
       <section id="expertise" className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-20">
         <p className="text-xs font-bold uppercase tracking-[0.2em] text-cyan-400 sm:text-sm">
           Core Competencies
         </p>
         <h2 className="mt-2 text-2xl font-bold text-white sm:mt-3 sm:text-3xl md:text-4xl">
-          Six Areas of Expertise
+          Three Primary Focus Areas
         </h2>
 
-                <div className="mt-8 grid gap-5 md:grid-cols-3">
+        <div className="mt-8 grid gap-5 md:grid-cols-3">
           {[
             ["01", "Biomedical & Wet-Lab Research", "Medical Microbiology · Pharmaceutical Microbiology · Biotechnology · Laboratory Research · Antimicrobial Testing"],
             ["02", "Software & AI/ML Engineering", "Software Engineering · Biomedical Software · Python · Artificial Intelligence · Machine Learning · Computer Vision"],
@@ -190,7 +188,34 @@ export default function Home() {
             </div>
           ))}
         </div>
-      </div>
+      </section>
+
+      {/* ABOUT */}
+      <section id="about" className="border-y border-white/10 bg-white/[0.02]">
+        <div className="mx-auto max-w-7xl scroll-mt-20 px-4 py-14 sm:px-6 sm:py-20">
+          <div className="grid gap-8 md:grid-cols-[0.7fr_1.3fr] md:gap-12">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-[0.2em] text-cyan-400 sm:text-sm">01 / About Me</p>
+              <h2 className="mt-3 text-2xl font-bold leading-tight text-white sm:text-3xl md:text-4xl">
+                Where science meets technology.
+              </h2>
+            </div>
+            <div className="space-y-4 text-sm leading-7 text-slate-400 sm:space-y-5 sm:text-base sm:leading-8 text-justify">
+              <p>
+                My professional journey is rooted in medical microbiology, where laboratory research introduced me to the challenges of biological investigation, diagnostics and scientific analysis.
+              </p>
+              <p>
+                This foundation led me into computational biomedical engineering, bioinformatics, machine learning and software development. I am particularly interested in applying computational methods to biological datasets and developing intelligent tools that support biomedical research.
+              </p>
+              <p>
+                My work combines scientific understanding with practical engineering, from computer vision systems for microbial colony analysis to biomedical hardware prototypes and mathematical modelling.
+              </p>
+              <Link href="/about" className="inline-block font-semibold text-cyan-400 hover:text-cyan-300">
+                Discover My Background &rarr;
+              </Link>
+            </div>
+          </div>
+        </div>
       </section>
 
       {/* PROJECTS */}
