@@ -234,22 +234,25 @@ export const experience = [
 
 export const education = [
   {
-    degree: "B.Sc. Microbiology (Medical)",
+    degree: "Microbiology (Medical)",
+    award: "Bachelor of Science Degree",
     school: "Olabisi Onabanjo University, Nigeria",
     period: "2015 - 2019 · COMPLETED",
     detail: "Focus: Medical Microbiology, Laboratory Diagnostics, Microbial Analysis, Research Methodology",
   },
   {
-    degree: "PGD Biomedical Engineering",
+    degree: "Biomedical Engineering",
+    award: "Postgraduate Degree",
     school: "University of Lagos, Nigeria",
-    period: "Academic Requirements Completed – Oct 2026",
-    detail: "Focus: Computational Biomedical Engineering, Biomedical Data Science, Machine Learning, Bioinformatics, Software Development. Official result and certificate pending.",
+    period: "2026 · CERTIFICATE PENDING",
+    detail: "Focus: Computational Biomedical Engineering, Biomedical Data Science, Machine Learning, Bioinformatics, Software Development. Certificate pending.",
   },
   {
-    degree: "B.Sc. Computer Science (Software Engineering & AI)",
-    school: "University of the People",
-    period: "2026 - 2028 · IN PROGRESS (Expected 2028)",
-    detail: "Focus: Software Engineering, Artificial Intelligence, Algorithms, Data Structures",
+    degree: "Computer Science (Software Engineering and AI/ML)",
+    award: "Bachelor of Science Degree",
+    school: "University of the People, Pasadena, California, USA",
+    period: "2026 - 2029 · IN PROGRESS (EXPECTED 2029)",
+    detail: "Focus: Software Engineering, Artificial Intelligence, Machine Learning, Algorithms, Data Structures",
   },
 ];
 

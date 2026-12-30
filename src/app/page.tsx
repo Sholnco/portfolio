@@ -335,8 +335,17 @@ export default function Home() {
             <div key={i} className="rounded-2xl border border-white/10 bg-[#0d1422] p-6">
               <p className="text-xs font-bold uppercase tracking-widest text-cyan-400">{ed.period}</p>
               <h3 className="mt-3 text-lg font-bold text-white">{ed.degree}</h3>
-              <p className="mt-1 text-sm text-slate-400">{ed.school}</p>
-              {ed.detail && <p className="mt-4 border-t border-white/10 pt-4 text-sm text-slate-500">{ed.detail}</p>}
+              {ed.award && (
+                <p className="mt-1 text-xs font-semibold uppercase tracking-wider text-cyan-300/90">
+                  {ed.award}
+                </p>
+              )}
+              <p className="mt-2 text-sm text-slate-400">{ed.school}</p>
+              {ed.detail && (
+                <p className="mt-4 border-t border-white/10 pt-4 text-sm text-slate-500">
+                  {ed.detail}
+                </p>
+              )}
             </div>
           ))}
         </div>
