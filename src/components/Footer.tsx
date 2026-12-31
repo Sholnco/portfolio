@@ -14,6 +14,7 @@ export default function Footer() {
           <a href={profile.github} target="_blank" rel="noreferrer" className="text-cyan-400 hover:text-cyan-300">GitHub</a>
           <a href={profile.linkedin} target="_blank" rel="noreferrer" className="text-cyan-400 hover:text-cyan-300">LinkedIn</a>
           <a href={profile.orcid} target="_blank" rel="noreferrer" className="text-cyan-400 hover:text-cyan-300">ORCID</a>
+          <a href={profile.researcherIdUrl} target="_blank" rel="noreferrer" className="text-cyan-400 hover:text-cyan-300">Web of Science</a>
           <a href="/motech-connect" className="text-cyan-400 hover:text-cyan-300">MoTech Connect</a>
           <a href="/gallery" className="text-cyan-400 hover:text-cyan-300">Gallery</a>
           <a href="/equipment" className="text-cyan-400 hover:text-cyan-300">Equipment</a>

@@ -8,6 +8,8 @@ export const profile = {
   linkedin: "https://linkedin.com/in/olushola-matthew-b185481a",
   github: "https://github.com/Sholnco",
   orcid: "https://orcid.org/0000-0002-5307-0446",
+  researcherId: "RWG-3621-2026",
+  researcherIdUrl: "https://www.webofscience.com/wos/author/record/RWG-3621-2026",
   summary: "Biomedical Technology and Research Professional working at the intersection of biomedical sciences, microbiology, biotechnology, biomedical engineering, software engineering, and artificial intelligence. Combines scientific knowledge and hands-on laboratory research experience with engineering principles, programming, data analytics, computational methods, and AI technologies to investigate biological problems and develop innovative solutions to biomedical and healthcare challenges.",
   yearsLabExperience: "3+",
   cvUrl: "/cv.pdf",

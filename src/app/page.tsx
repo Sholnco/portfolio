@@ -103,6 +103,7 @@ export default function Home() {
               <a href={profile.github} target="_blank" rel="noreferrer" className="hover:text-cyan-400">GitHub</a>
               <a href={profile.linkedin} target="_blank" rel="noreferrer" className="hover:text-cyan-400">LinkedIn</a>
               <a href={profile.orcid} target="_blank" rel="noreferrer" className="hover:text-cyan-400">ORCID</a>
+              <a href={profile.researcherIdUrl} target="_blank" rel="noreferrer" className="hover:text-cyan-400">Web of Science</a>
               <span>{profile.location}</span>
             </div>
           </div>
